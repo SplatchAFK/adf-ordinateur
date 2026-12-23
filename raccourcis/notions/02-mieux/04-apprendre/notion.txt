@@ -1,0 +1,11 @@
+titre: Les retenir sans effort
+genre: liens
+
+ressource: Aide de GNOME, Les raccourcis clavier utiles | https://help.gnome.org/gnome-help/shell-keyboard-shortcuts.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Répétition espacée | https://fr.wikipedia.org/wiki/R%C3%A9p%C3%A9tition_espac%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire procédurale | https://fr.wikipedia.org/wiki/M%C3%A9moire_proc%C3%A9durale | français | article | CC BY-SA
+ressource: Wikipédia, Anki | https://fr.wikipedia.org/wiki/Anki | français | article | CC BY-SA
+ressource: Wikipédia, Mnémotechnique | https://fr.wikipedia.org/wiki/Mn%C3%A9motechnique | français | article | CC BY-SA
+ressource: Wikipedia, Spaced repetition | https://en.wikipedia.org/wiki/Spaced_repetition | anglais | article | CC BY-SA
+ressource: Wikipedia, Muscle memory | https://en.wikipedia.org/wiki/Muscle_memory | anglais | article | CC BY-SA
+ressource: Wikipedia, Mnemonic | https://en.wikipedia.org/wiki/Mnemonic | anglais | article | CC BY-SA

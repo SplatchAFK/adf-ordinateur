@@ -1,0 +1,10 @@
+titre: Des broches pour tout brancher
+genre: liens
+
+ressource: SparkFun, Raspberry gPIo | https://learn.sparkfun.com/tutorials/raspberry-gpio | anglais | cours | CC BY-SA
+ressource: SparkFun, How to Use a Breadboard | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard | anglais | cours | CC BY-SA
+ressource: SparkFun, Light-Emitting Diodes (LEDs) | https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds | anglais | cours | CC BY-SA
+ressource: Wikipédia, General Purpose Input/Output | https://fr.wikipedia.org/wiki/General_Purpose_Input/Output | français | article | CC BY-SA
+ressource: Wikipedia, General-purpose input/output | https://en.wikipedia.org/wiki/General-purpose_input/output | anglais | article | CC BY-SA
+ressource: Documentation du Raspberry Pi, Gpio on raspberry pi.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc | anglais | référence | CC BY-SA
+ressource: Documentation du Raspberry Pi, Using gpio.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/os/using-gpio.adoc | anglais | référence | CC BY-SA

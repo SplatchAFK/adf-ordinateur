@@ -1,0 +1,9 @@
+titre: Un schéma plutôt qu'un paragraphe
+genre: liens
+
+ressource: Documentation de GitHub, Création de diagrammes | https://docs.github.com/fr/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams | français | cours | CC BY
+ressource: Wikipédia, Carte heuristique | https://fr.wikipedia.org/wiki/Carte_heuristique | français | article | CC BY-SA
+ressource: Wikipédia, Inkscape | https://fr.wikipedia.org/wiki/Inkscape | français | article | CC BY-SA
+ressource: Wikipedia, Mind map | https://en.wikipedia.org/wiki/Mind_map | anglais | article | CC BY-SA
+ressource: Wikipedia, Diagram | https://en.wikipedia.org/wiki/Diagram | anglais | article | CC BY-SA
+ressource: Wikipedia, Flowchart | https://en.wikipedia.org/wiki/Flowchart | anglais | article | CC BY-SA

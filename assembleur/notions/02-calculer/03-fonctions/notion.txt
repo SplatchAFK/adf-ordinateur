@@ -1,0 +1,10 @@
+titre: La pile et les fonctions
+genre: liens
+
+ressource: Wikilivres, X86/La pile | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/La_pile | français | cours | CC BY-SA
+ressource: Wikilivres, La pile d'appel et les fonctions | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_pile_d'appel_et_les_fonctions | français | cours | CC BY-SA
+ressource: Wikibooks, Calling Conventions | https://en.wikibooks.org/wiki/X86_Disassembly/Calling_Conventions | anglais | cours | CC BY-SA
+ressource: Exercism, Two-Fer | https://exercism.org/fr/tracks/x86-64-assembly/exercises/two-fer | français | exercice | MIT
+ressource: Wikipédia, Pile d'exécution | https://fr.wikipedia.org/wiki/Pile_d'ex%C3%A9cution | français | article | CC BY-SA
+ressource: Wikipedia, Calling convention | https://en.wikipedia.org/wiki/Calling_convention | anglais | article | CC BY-SA
+ressource: Wikipedia, Call stack | https://en.wikipedia.org/wiki/Call_stack | anglais | article | CC BY-SA

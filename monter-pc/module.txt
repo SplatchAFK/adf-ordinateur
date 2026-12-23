@@ -1,0 +1,9 @@
+id: monter-pc
+genre: cursus
+nom: Monter un ordinateur
+description: Des pièces sur une table à une machine qui démarre.
+version: 0.1.0
+base: 0.1.0
+groupe: choisir | Choisir
+groupe: monter | Monter
+groupe: panne | Il ne démarre pas

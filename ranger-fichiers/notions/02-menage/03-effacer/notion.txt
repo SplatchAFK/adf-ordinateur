@@ -1,0 +1,10 @@
+titre: Effacer pour de vrai
+genre: liens
+
+ressource: Aide de GNOME, Suppression de fichiers et de dossiers | https://help.gnome.org/gnome-help/files-delete.html.fr | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : supprimer les données de votre ordinateur en toute sécurité | https://ssd.eff.org/fr/module/guide-pratique-supprimer-vos-donn%C3%A9es-en-toute-s%C3%A9curit%C3%A9-sous-windows | français | cours | CC BY
+ressource: Security in a Box, Détruire des informations sensibles | https://securityinabox.org/fr/files/destroy-sensitive-information | français | cours | CC BY-SA
+ressource: Wikipédia, Corbeille (informatique) | https://fr.wikipedia.org/wiki/Corbeille_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Data erasure | https://en.wikipedia.org/wiki/Data_erasure | anglais | article | CC BY-SA
+ressource: Wikipedia, File deletion | https://en.wikipedia.org/wiki/File_deletion | anglais | article | CC BY-SA
+ressource: Wikipedia, Data remanence | https://en.wikipedia.org/wiki/Data_remanence | anglais | article | CC BY-SA

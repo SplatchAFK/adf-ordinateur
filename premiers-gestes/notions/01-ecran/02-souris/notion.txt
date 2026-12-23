@@ -1,0 +1,10 @@
+titre: Souris, pavé tactile et écran tactile
+genre: liens
+
+ressource: Aide de GNOME, Souris, pavé tactile et écran tactile | https://help.gnome.org/gnome-help/mouse.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Clic, glissement et défilement avec le pavé tactile | https://help.gnome.org/gnome-help/mouse-touchpad-click.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Réglage de la rapidité de la souris et du pavé tactile | https://help.gnome.org/gnome-help/mouse-sensitivity.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Utilisation des mouvements sur les pavé tactiles et les écrans tactiles | https://help.gnome.org/gnome-help/touchscreen-gestures.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Souris (informatique) | https://fr.wikipedia.org/wiki/Souris_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Pavé tactile | https://fr.wikipedia.org/wiki/Pav%C3%A9_tactile | français | article | CC BY-SA
+ressource: Wikipedia, Computer mouse | https://en.wikipedia.org/wiki/Computer_mouse | anglais | article | CC BY-SA

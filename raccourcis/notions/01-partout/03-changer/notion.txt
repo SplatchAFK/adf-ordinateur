@@ -1,0 +1,9 @@
+titre: Passer d'une fenêtre à l'autre
+genre: liens
+
+ressource: Aide de GNOME, Basculement entre fenêtres | https://help.gnome.org/gnome-help/shell-windows-switching.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Changement d’espace de travail | https://help.gnome.org/gnome-help/shell-workspaces-switch.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Juxtaposition de fenêtres | https://help.gnome.org/gnome-help/shell-windows-tiled.html.fr | français | cours | CC BY-SA
+ressource: Wikipedia, Alt-Tab | https://en.wikipedia.org/wiki/Alt-Tab | anglais | article | CC BY-SA
+ressource: Wikipedia, Virtual desktop | https://en.wikipedia.org/wiki/Virtual_desktop | anglais | article | CC BY-SA
+ressource: Wikipedia, Tiling window manager | https://en.wikipedia.org/wiki/Tiling_window_manager | anglais | article | CC BY-SA

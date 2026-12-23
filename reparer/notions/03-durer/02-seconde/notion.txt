@@ -1,0 +1,11 @@
+titre: Une seconde vie
+genre: liens
+
+ressource: Linux Goffinet, Installation Linux Debian | https://linux.goffinet.org/administration/introduction-a-linux/installation-linux-debian/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Pourquoi la distribution Debian ? | https://debian-handbook.info/browse/fr-FR/stable/sect.why-debian.html | français | cours | CC BY-SA
+ressource: Wikipédia, Emmabuntüs | https://fr.wikipedia.org/wiki/Emmabunt%C3%BCs | français | article | CC BY-SA
+ressource: Wikipédia, Produit reconditionné | https://fr.wikipedia.org/wiki/Produit_reconditionn%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Lubuntu | https://fr.wikipedia.org/wiki/Lubuntu | français | article | CC BY-SA
+ressource: Wikipedia, Electronic waste recycling | https://en.wikipedia.org/wiki/Electronic_waste_recycling | anglais | article | CC BY-SA
+ressource: Wikipedia, Comparison of lightweight Linux distributions | https://en.wikipedia.org/wiki/Comparison_of_lightweight_Linux_distributions | anglais | article | CC BY-SA
+ressource: Wikipedia, Refurbishment (electronics) | https://en.wikipedia.org/wiki/Refurbishment_(electronics) | anglais | article | CC BY-SA

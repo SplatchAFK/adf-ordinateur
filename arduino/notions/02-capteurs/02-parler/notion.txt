@@ -1,0 +1,10 @@
+titre: Lui parler depuis l'ordinateur
+genre: liens
+
+ressource: Documentation d'Arduino, ASCIITable | https://docs.arduino.cc/built-in-examples/communication/ASCIITable/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Physical Pixel | https://docs.arduino.cc/built-in-examples/communication/PhysicalPixel/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Read ASCIIString | https://docs.arduino.cc/built-in-examples/communication/ReadASCIIString/ | anglais | cours | CC BY-SA
+ressource: SparkFun, Serial Communication | https://learn.sparkfun.com/tutorials/serial-communication | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Serial Event | https://docs.arduino.cc/built-in-examples/communication/SerialEvent/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, UART | https://fr.wikipedia.org/wiki/UART | français | article | CC BY-SA
+ressource: Wikipedia, Universal asynchronous receiver-transmitter | https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter | anglais | article | CC BY-SA

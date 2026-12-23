@@ -1,0 +1,10 @@
+titre: Les réglages qui comptent
+genre: liens
+
+ressource: Privacy Guides, Navigateurs de Bureau | https://www.privacyguides.org/fr/desktop-browsers/ | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Navigation privée | https://fr.wikipedia.org/wiki/Navigation_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Private browsing | https://en.wikipedia.org/wiki/Private_browsing | anglais | article | CC BY-SA
+ressource: Wikipedia, Browser security | https://en.wikipedia.org/wiki/Browser_security | anglais | article | CC BY-SA
+ressource: Wikipedia, Do Not Track | https://en.wikipedia.org/wiki/Do_Not_Track | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Démarrer depuis une clé
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Installation | https://debian-handbook.info/browse/fr-FR/stable/installation.html | français | cours | CC BY-SA
+ressource: tldr, dd | https://github.com/tldr-pages/tldr/blob/main/pages/common/dd.md | anglais | exemples | CC BY
+ressource: Wikipédia, Live USB | https://fr.wikipedia.org/wiki/Live_USB | français | article | CC BY-SA
+ressource: Wikipédia, Live CD | https://fr.wikipedia.org/wiki/Live_CD | français | article | CC BY-SA
+ressource: Wikipedia, Live USB | https://en.wikipedia.org/wiki/Live_USB | anglais | article | CC BY-SA
+ressource: Wikipedia, Ventoy | https://en.wikipedia.org/wiki/Ventoy | anglais | article | CC BY-SA
+ressource: Wikipedia, Rufus (software) | https://en.wikipedia.org/wiki/Rufus_(software) | anglais | article | CC BY-SA
+ressource: ArchWiki, USB flash installation medium | https://wiki.archlinux.org/title/USB_flash_installation_medium | anglais | référence | GNU FDL

@@ -1,0 +1,9 @@
+id: bureautique
+genre: cursus
+nom: Textes et présentations
+description: Des documents propres, sans se battre avec la mise en page.
+version: 0.1.0
+base: 0.1.0
+groupe: texte | Un texte
+groupe: montrer | Présenter
+groupe: partager | Partager

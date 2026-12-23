@@ -1,0 +1,10 @@
+titre: Qui tourne tout le temps
+genre: liens
+
+ressource: Linux Goffinet, Démarrage du système Linux | https://linux.goffinet.org/administration/processus-et-demarrage/demarrage-du-systeme-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Mise à jour automatique | https://debian-handbook.info/browse/fr-FR/stable/sect.automatic-upgrades.html | français | cours | CC BY-SA
+ressource: tldr, systemctl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/systemctl.md | français | exemples | CC BY
+ressource: Wikipédia, Systemd | https://fr.wikipedia.org/wiki/Systemd | français | article | CC BY-SA
+ressource: Wikipedia, Uninterruptible power supply | https://en.wikipedia.org/wiki/Uninterruptible_power_supply | anglais | article | CC BY-SA
+ressource: ArchWiki, Systemd | https://wiki.archlinux.org/title/Systemd | anglais | référence | GNU FDL
+ressource: ArchWiki, Fail2ban | https://wiki.archlinux.org/title/Fail2ban | anglais | référence | GNU FDL

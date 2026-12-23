@@ -1,0 +1,11 @@
+titre: Une carte qui se connecte
+genre: liens
+
+ressource: SparkFun, ESP32 Thing Hookup Guide | https://learn.sparkfun.com/tutorials/esp32-thing-hookup-guide | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Arduino iot cloud | https://docs.arduino.cc/learn/starting-guide/arduino-iot-cloud/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, ESP32 | https://fr.wikipedia.org/wiki/ESP32 | français | article | CC BY-SA
+ressource: Wikipédia, ESP8266 | https://fr.wikipedia.org/wiki/ESP8266 | français | article | CC BY-SA
+ressource: Wikipédia, MicroPython | https://fr.wikipedia.org/wiki/MicroPython | français | article | CC BY-SA
+ressource: Wikipedia, ESP32 | https://en.wikipedia.org/wiki/ESP32 | anglais | article | CC BY-SA
+ressource: Wikipedia, ESP8266 | https://en.wikipedia.org/wiki/ESP8266 | anglais | article | CC BY-SA
+ressource: Wikipedia, MicroPython | https://en.wikipedia.org/wiki/MicroPython | anglais | article | CC BY-SA

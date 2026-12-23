@@ -1,0 +1,10 @@
+titre: Pour quoi faire
+genre: liens
+
+ressource: Wikibooks, 3D Printing | https://en.wikibooks.org/wiki/3D_Printing | anglais | cours | CC BY-SA
+ressource: Wikipédia, Impression 3D | https://fr.wikipedia.org/wiki/Impression_3D | français | article | CC BY-SA
+ressource: Wikipédia, Prototypage rapide | https://fr.wikipedia.org/wiki/Prototypage_rapide | français | article | CC BY-SA
+ressource: Wikipedia, Applications of 3D printing | https://en.wikipedia.org/wiki/Applications_of_3D_printing | anglais | article | CC BY-SA
+ressource: Wikipedia, Rapid prototyping | https://en.wikipedia.org/wiki/Rapid_prototyping | anglais | article | CC BY-SA
+ressource: Wikipedia, E-NABLE | https://en.wikipedia.org/wiki/E-NABLE | anglais | article | CC BY-SA
+ressource: Wikipedia, Spare part | https://en.wikipedia.org/wiki/Spare_part | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Garder une image de l'écran
+genre: liens
+
+ressource: Aide de GNOME, Captures d’écran et vidéos d’écran | https://help.gnome.org/gnome-help/screen-shot-record.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Capture d'écran | https://fr.wikipedia.org/wiki/Capture_d'%C3%A9cran | français | article | CC BY-SA
+ressource: Wikipédia, Vidéographie (informatique) | https://fr.wikipedia.org/wiki/Vid%C3%A9ographie_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Screenshot | https://en.wikipedia.org/wiki/Screenshot | anglais | article | CC BY-SA
+ressource: Wikipedia, Print Screen | https://en.wikipedia.org/wiki/Print_Screen | anglais | article | CC BY-SA
+ressource: Wikipedia, Screencast | https://en.wikipedia.org/wiki/Screencast | anglais | article | CC BY-SA
+ressource: Wikipedia, Snipping Tool | https://en.wikipedia.org/wiki/Snipping_Tool | anglais | article | CC BY-SA

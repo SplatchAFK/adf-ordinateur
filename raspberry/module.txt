@@ -1,0 +1,9 @@
+id: raspberry
+genre: cursus
+nom: Raspberry Pi
+description: Un vrai ordinateur, grand comme une carte.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Débuter
+groupe: objets | Relier des objets
+groupe: serveur | Un petit serveur

@@ -1,0 +1,9 @@
+titre: Les messages indésirables
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : éviter les attaques de phishing ou hameçonnage | https://ssd.eff.org/fr/module/guide-pratique-%C3%A9viter-les-attaques-par-hame%C3%A7onnage | français | cours | CC BY
+ressource: Wikipédia, Spam | https://fr.wikipedia.org/wiki/Spam | français | article | CC BY-SA
+ressource: Wikipédia, Hameçonnage | https://fr.wikipedia.org/wiki/Hame%C3%A7onnage | français | article | CC BY-SA
+ressource: Wikipedia, Email spam | https://en.wikipedia.org/wiki/Email_spam | anglais | article | CC BY-SA
+ressource: Wikipedia, Email filtering | https://en.wikipedia.org/wiki/Email_filtering | anglais | article | CC BY-SA
+ressource: Wikipedia, Naive Bayes classifier | https://en.wikipedia.org/wiki/Naive_Bayes_classifier | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Lire un schéma
+genre: liens
+
+ressource: Wikilivres, Électronique | https://fr.wikibooks.org/wiki/%C3%89lectronique | français | cours | CC BY-SA
+ressource: SparkFun, How to Read a Schematic | https://learn.sparkfun.com/tutorials/how-to-read-a-schematic | anglais | cours | CC BY-SA
+ressource: Wikipédia, Schéma électrique | https://fr.wikipedia.org/wiki/Sch%C3%A9ma_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipédia, Symbole électronique | https://fr.wikipedia.org/wiki/Symbole_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, KiCad | https://fr.wikipedia.org/wiki/KiCad | français | article | CC BY-SA
+ressource: Wikipedia, Circuit diagram | https://en.wikipedia.org/wiki/Circuit_diagram | anglais | article | CC BY-SA
+ressource: Wikipedia, Electronic symbol | https://en.wikipedia.org/wiki/Electronic_symbol | anglais | article | CC BY-SA
+ressource: Wikipedia, KiCad | https://en.wikipedia.org/wiki/KiCad | anglais | article | CC BY-SA

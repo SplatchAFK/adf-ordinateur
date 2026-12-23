@@ -1,0 +1,11 @@
+titre: Allumer, éteindre, verrouiller
+genre: liens
+
+ressource: Aide de GNOME, Aperçu visuel de GNOME | https://help.gnome.org/gnome-help/shell-introduction.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Déconnexion, extinction, ou changement d’utilisateur | https://help.gnome.org/gnome-help/shell-exit.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Énergie et batterie | https://help.gnome.org/gnome-help/power.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, Le démarrage de l'ordinateur | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_d%C3%A9marrage_de_l'ordinateur | français | cours | CC BY-SA
+ressource: Wikipédia, Ordinateur personnel | https://fr.wikipedia.org/wiki/Ordinateur_personnel | français | article | CC BY-SA
+ressource: Wikipédia, Système d'exploitation | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'exploitation | français | article | CC BY-SA
+ressource: Wikipédia, Veille (mode de fonctionnement) | https://fr.wikipedia.org/wiki/Veille_(mode_de_fonctionnement) | français | article | CC BY-SA
+ressource: Wikipedia, Sleep mode | https://en.wikipedia.org/wiki/Sleep_mode | anglais | article | CC BY-SA

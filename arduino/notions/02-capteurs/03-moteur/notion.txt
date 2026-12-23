@@ -1,0 +1,11 @@
+titre: Faire bouger un moteur
+genre: liens
+
+ressource: Documentation d'Arduino, Servo motors | https://docs.arduino.cc/learn/electronics/servo-motors/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Stepper motors | https://docs.arduino.cc/learn/electronics/stepper-motors/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Analog output | https://docs.arduino.cc/learn/microcontrollers/analog-output/ | anglais | cours | CC BY-SA
+ressource: SparkFun, Hobby Servo Tutorial | https://learn.sparkfun.com/tutorials/hobby-servo-tutorial | anglais | cours | CC BY-SA
+ressource: Wikipédia, Servomoteur | https://fr.wikipedia.org/wiki/Servomoteur | français | article | CC BY-SA
+ressource: Wikipédia, Modulation de largeur d'impulsion | https://fr.wikipedia.org/wiki/Modulation_de_largeur_d'impulsion | français | article | CC BY-SA
+ressource: Wikipedia, Servomotor | https://en.wikipedia.org/wiki/Servomotor | anglais | article | CC BY-SA
+ressource: Wikipedia, Pulse-width modulation | https://en.wikipedia.org/wiki/Pulse-width_modulation | anglais | article | CC BY-SA

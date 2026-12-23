@@ -1,0 +1,10 @@
+titre: Calculer
+genre: liens
+
+ressource: Wikilivres, X86/Opérations arithmétiques et logiques | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Op%C3%A9rations_arithm%C3%A9tiques_et_logiques | français | cours | CC BY-SA
+ressource: Wikibooks, Arithmetic | https://en.wikibooks.org/wiki/X86_Assembly/Arithmetic | anglais | cours | CC BY-SA
+ressource: Wikibooks, Logic | https://en.wikibooks.org/wiki/X86_Assembly/Logic | anglais | cours | CC BY-SA
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/x86-64-assembly/exercises/hello-world | français | exercice | MIT
+ressource: Rosetta Code, Integer overflow | https://rosettacode.org/wiki/Integer_overflow | anglais | exemples | GNU FDL
+ressource: Wikipedia, List of x86 instructions | https://en.wikipedia.org/wiki/List_of_x86_instructions | anglais | article | CC BY-SA
+ressource: Wikipedia, Two's complement | https://en.wikipedia.org/wiki/Two's_complement | anglais | article | CC BY-SA

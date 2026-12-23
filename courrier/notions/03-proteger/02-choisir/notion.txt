@@ -1,0 +1,10 @@
+titre: Choisir son service
+genre: liens
+
+ressource: Privacy Guides, Services d'e-mail | https://www.privacyguides.org/fr/email/ | français | cours | CC BY-SA
+ressource: Security in a Box, Sécurisez vos communications par courriel | https://securityinabox.org/fr/communication/secure-email | français | cours | CC BY-SA
+ressource: Security in a Box, Outils liés | https://securityinabox.org/fr/communication/tools | français | cours | CC BY-SA
+ressource: Wikipédia, Proton Mail | https://fr.wikipedia.org/wiki/Proton_Mail | français | article | CC BY-SA
+ressource: Wikipédia, Messagerie web | https://fr.wikipedia.org/wiki/Messagerie_web | français | article | CC BY-SA
+ressource: Wikipédia, Collectif des hébergeurs alternatifs, transparents, ouverts, neutres et solidaires | https://fr.wikipedia.org/wiki/Collectif_des_h%C3%A9bergeurs_alternatifs,_transparents,_ouverts,_neutres_et_solidaires | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of webmail providers | https://en.wikipedia.org/wiki/Comparison_of_webmail_providers | anglais | article | CC BY-SA

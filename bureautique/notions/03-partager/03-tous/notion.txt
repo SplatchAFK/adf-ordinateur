@@ -1,0 +1,10 @@
+titre: Un document pour tous
+genre: liens
+
+ressource: web.dev, Images | https://web.dev/learn/accessibility/images?hl=fr | français | cours | CC BY
+ressource: web.dev, Couleur et contraste | https://web.dev/learn/accessibility/color-contrast?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Accessibilité numérique | https://fr.wikipedia.org/wiki/Accessibilit%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Alternative textuelle | https://fr.wikipedia.org/wiki/Alternative_textuelle | français | article | CC BY-SA
+ressource: Wikipédia, Facile à lire et à comprendre | https://fr.wikipedia.org/wiki/Facile_%C3%A0_lire_et_%C3%A0_comprendre | français | article | CC BY-SA
+ressource: Wikipedia, PDF/UA | https://en.wikipedia.org/wiki/PDF/UA | anglais | article | CC BY-SA
+ressource: Wikipedia, Easy read | https://en.wikipedia.org/wiki/Easy_read | anglais | article | CC BY-SA

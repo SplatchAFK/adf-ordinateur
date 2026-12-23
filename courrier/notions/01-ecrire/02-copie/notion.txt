@@ -1,0 +1,10 @@
+titre: Copie, copie cachée et pièces jointes
+genre: liens
+
+ressource: Security in a Box, Sécurisez vos communications par courriel | https://securityinabox.org/fr/communication/secure-email | français | cours | CC BY-SA
+ressource: Wikipédia, Copie carbone | https://fr.wikipedia.org/wiki/Copie_carbone | français | article | CC BY-SA
+ressource: Wikipédia, Pièce jointe | https://fr.wikipedia.org/wiki/Pi%C3%A8ce_jointe | français | article | CC BY-SA
+ressource: Wikipédia, Courrier électronique | https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipedia, Blind carbon copy | https://en.wikipedia.org/wiki/Blind_carbon_copy | anglais | article | CC BY-SA
+ressource: Wikipedia, Carbon copy | https://en.wikipedia.org/wiki/Carbon_copy | anglais | article | CC BY-SA
+ressource: Wikipedia, Email attachment | https://en.wikipedia.org/wiki/Email_attachment | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Ses mots de passe
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Choisir un gestionnaire de mots de passe | https://ssd.eff.org/fr/module/choisir-le-gestionnaire-de-mots-de-passe-qui-vous-convient | français | cours | CC BY
+ressource: Security in a Box, Gérez vos mots de passe en toute sécurité | https://securityinabox.org/fr/passwords/password-managers | français | cours | CC BY-SA
+ressource: Privacy Guides, Gestionnaires de mots de passe | https://www.privacyguides.org/fr/passwords/ | français | cours | CC BY-SA
+ressource: Wikipédia, Gestionnaire de mots de passe | https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe | français | article | CC BY-SA
+ressource: Wikipédia, KeePassXC | https://fr.wikipedia.org/wiki/KeePassXC | français | article | CC BY-SA
+ressource: Wikipedia, Password manager | https://en.wikipedia.org/wiki/Password_manager | anglais | article | CC BY-SA
+ressource: Wikipedia, Bitwarden | https://en.wikipedia.org/wiki/Bitwarden | anglais | article | CC BY-SA

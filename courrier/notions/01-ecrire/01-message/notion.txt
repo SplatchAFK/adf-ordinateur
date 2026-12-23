@@ -1,0 +1,10 @@
+titre: Un message qu'on lit
+genre: liens
+
+ressource: Google, guides de style, Markdown style guide | https://google.github.io/styleguide/docguide/style.html | anglais | cours | CC BY
+ressource: Wikipédia, Courrier électronique | https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipédia, Nétiquette | https://fr.wikipedia.org/wiki/N%C3%A9tiquette | français | article | CC BY-SA
+ressource: Wikipedia, Etiquette in technology | https://en.wikipedia.org/wiki/Etiquette_in_technology | anglais | article | CC BY-SA
+ressource: Wikipedia, Email | https://en.wikipedia.org/wiki/Email | anglais | article | CC BY-SA
+ressource: Wikipedia, Plain language | https://en.wikipedia.org/wiki/Plain_language | anglais | article | CC BY-SA
+ressource: Wikipedia, Posting style | https://en.wikipedia.org/wiki/Posting_style | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Aller sur internet
+genre: liens
+
+ressource: Aide de GNOME, Connexion à un réseau sans fil | https://help.gnome.org/gnome-help/net-wireless-connect.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Connexion à un réseau filaire (Ethernet) | https://help.gnome.org/gnome-help/net-wired-connect.html.fr | français | cours | CC BY-SA
+ressource: Security in a Box, Comment fonctionne internet et comment il peut être censuré | https://securityinabox.org/fr/internet-connection/how-the-internet-works | français | cours | CC BY-SA
+ressource: MDN, Le fonctionnement de l'Internet | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work | français | cours | CC BY-SA
+ressource: Wikipédia, Internet | https://fr.wikipedia.org/wiki/Internet | français | article | CC BY-SA
+ressource: Wikipédia, Navigateur web | https://fr.wikipedia.org/wiki/Navigateur_web | français | article | CC BY-SA
+ressource: Wikipédia, Fournisseur d'accès à Internet | https://fr.wikipedia.org/wiki/Fournisseur_d'acc%C3%A8s_%C3%A0_Internet | français | article | CC BY-SA

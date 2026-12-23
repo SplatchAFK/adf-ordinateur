@@ -1,0 +1,10 @@
+titre: L'assembler
+genre: liens
+
+ressource: Wikibooks, Assembly | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Assembly | anglais | cours | CC BY-SA
+ressource: Wikibooks, How To Assemble A Desktop PC | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC | anglais | cours | CC BY-SA
+ressource: Wikipédia, Décharge électrostatique | https://fr.wikipedia.org/wiki/D%C3%A9charge_%C3%A9lectrostatique | français | article | CC BY-SA
+ressource: Wikipédia, Pâte thermique | https://fr.wikipedia.org/wiki/P%C3%A2te_thermique | français | article | CC BY-SA
+ressource: Wikipedia, Homebuilt computer | https://en.wikipedia.org/wiki/Homebuilt_computer | anglais | article | CC BY-SA
+ressource: Wikipedia, Electrostatic discharge | https://en.wikipedia.org/wiki/Electrostatic_discharge | anglais | article | CC BY-SA
+ressource: Wikipedia, Thermal paste | https://en.wikipedia.org/wiki/Thermal_paste | anglais | article | CC BY-SA

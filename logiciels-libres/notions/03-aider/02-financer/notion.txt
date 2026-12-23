@@ -1,0 +1,10 @@
+titre: Qui paie
+genre: liens
+
+ressource: Guides open source, Etre payé pour faire de l'Open Source | https://opensource.guide/fr/getting-paid/ | français | cours | CC BY
+ressource: Wikipédia, Modèles économiques des logiciels open source | https://fr.wikipedia.org/wiki/Mod%C3%A8les_%C3%A9conomiques_des_logiciels_open_source | français | article | CC BY-SA
+ressource: Wikipédia, Free Software Foundation | https://fr.wikipedia.org/wiki/Free_Software_Foundation | français | article | CC BY-SA
+ressource: Wikipédia, Liberapay | https://fr.wikipedia.org/wiki/Liberapay | français | article | CC BY-SA
+ressource: Wikipedia, Business models for open-source software | https://en.wikipedia.org/wiki/Business_models_for_open-source_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Free Software Foundation | https://en.wikipedia.org/wiki/Free_Software_Foundation | anglais | article | CC BY-SA
+ressource: Wikipedia, Log4Shell | https://en.wikipedia.org/wiki/Log4Shell | anglais | article | CC BY-SA

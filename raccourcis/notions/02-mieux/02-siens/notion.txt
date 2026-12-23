@@ -1,0 +1,10 @@
+titre: Créer les siens
+genre: liens
+
+ressource: Aide de GNOME, Définition de raccourcis clavier | https://help.gnome.org/gnome-help/keyboard-shortcuts-set.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Qu’est-ce que la touche Super ? | https://help.gnome.org/gnome-help/keyboard-key-super.html.fr | français | cours | CC BY-SA
+ressource: Documentation de VS Code, Keyboard shortcuts for Visual Studio Code | https://code.visualstudio.com/docs/configure/keybindings | anglais | cours | CC BY
+ressource: Wikipédia, AutoHotkey | https://fr.wikipedia.org/wiki/AutoHotkey | français | article | CC BY-SA
+ressource: Wikipédia, Macro-définition | https://fr.wikipedia.org/wiki/Macro-d%C3%A9finition | français | article | CC BY-SA
+ressource: Wikipedia, Macro (computer science) | https://en.wikipedia.org/wiki/Macro_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, AutoHotkey | https://en.wikipedia.org/wiki/AutoHotkey | anglais | article | CC BY-SA

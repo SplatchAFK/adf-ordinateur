@@ -1,0 +1,10 @@
+titre: Installer sans se faire piéger
+genre: liens
+
+ressource: Security in a Box, Protégez votre appareil contre les logiciels malveillants | https://securityinabox.org/fr/phones-and-computers/malware | français | cours | CC BY-SA
+ressource: Wikipédia, Logithèque | https://fr.wikipedia.org/wiki/Logith%C3%A8que | français | article | CC BY-SA
+ressource: Wikipédia, Gestionnaire de paquets | https://fr.wikipedia.org/wiki/Gestionnaire_de_paquets | français | article | CC BY-SA
+ressource: Wikipédia, F-Droid | https://fr.wikipedia.org/wiki/F-Droid | français | article | CC BY-SA
+ressource: Wikipedia, Potentially unwanted program | https://en.wikipedia.org/wiki/Potentially_unwanted_program | anglais | article | CC BY-SA
+ressource: Wikipedia, Package manager | https://en.wikipedia.org/wiki/Package_manager | anglais | article | CC BY-SA
+ressource: Wikipedia, Flatpak | https://en.wikipedia.org/wiki/Flatpak | anglais | article | CC BY-SA

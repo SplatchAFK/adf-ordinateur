@@ -1,0 +1,10 @@
+titre: Une page agréable à lire
+genre: liens
+
+ressource: web.dev, Typographie | https://web.dev/learn/design/typography?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Typographie | https://fr.wikipedia.org/wiki/Typographie | français | article | CC BY-SA
+ressource: Wikipédia, Mise en page | https://fr.wikipedia.org/wiki/Mise_en_page | français | article | CC BY-SA
+ressource: Wikipédia, Police de caractères | https://fr.wikipedia.org/wiki/Police_de_caract%C3%A8res | français | article | CC BY-SA
+ressource: Wikipedia, Page layout | https://en.wikipedia.org/wiki/Page_layout | anglais | article | CC BY-SA
+ressource: Wikipedia, Typographic alignment | https://en.wikipedia.org/wiki/Typographic_alignment | anglais | article | CC BY-SA
+ressource: Wikipedia, Line length | https://en.wikipedia.org/wiki/Line_length | anglais | article | CC BY-SA

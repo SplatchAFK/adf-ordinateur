@@ -1,0 +1,11 @@
+titre: Nettoyer et protéger
+genre: liens
+
+ressource: Wikibooks, Silencing | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Silencing | anglais | cours | CC BY-SA
+ressource: Wikibooks, Assembly | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Assembly | anglais | cours | CC BY-SA
+ressource: Wikipédia, Décharge électrostatique | https://fr.wikipedia.org/wiki/D%C3%A9charge_%C3%A9lectrostatique | français | article | CC BY-SA
+ressource: Wikipédia, Pâte thermique | https://fr.wikipedia.org/wiki/P%C3%A2te_thermique | français | article | CC BY-SA
+ressource: Wikipedia, Dust | https://en.wikipedia.org/wiki/Dust | anglais | article | CC BY-SA
+ressource: Wikipedia, Antistatic device | https://en.wikipedia.org/wiki/Antistatic_device | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer fan | https://en.wikipedia.org/wiki/Computer_fan | anglais | article | CC BY-SA
+ressource: Wikipedia, Computer cooling | https://en.wikipedia.org/wiki/Computer_cooling | anglais | article | CC BY-SA

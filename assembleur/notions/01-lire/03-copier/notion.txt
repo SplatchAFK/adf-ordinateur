@@ -1,0 +1,10 @@
+titre: Copier et adresser
+genre: liens
+
+ressource: Wikilivres, X86/Copie entre registres et mémoire | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Copie_entre_registres_et_m%C3%A9moire | français | cours | CC BY-SA
+ressource: Wikilivres, Les modes d'adressage | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_modes_d'adressage | français | cours | CC BY-SA
+ressource: Wikibooks, Data Transfer | https://en.wikibooks.org/wiki/X86_Assembly/Data_Transfer | anglais | cours | CC BY-SA
+ressource: Wikipédia, Mode d'adressage | https://fr.wikipedia.org/wiki/Mode_d'adressage | français | article | CC BY-SA
+ressource: Wikipedia, Addressing mode | https://en.wikipedia.org/wiki/Addressing_mode | anglais | article | CC BY-SA
+ressource: Wikipedia, Endianness | https://en.wikipedia.org/wiki/Endianness | anglais | article | CC BY-SA
+ressource: Manuel de GDB, Memory (Debugging with GDB) | https://sourceware.org/gdb/current/onlinedocs/gdb.html/Memory.html | anglais | référence | GNU FDL

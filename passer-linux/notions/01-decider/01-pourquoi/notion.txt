@@ -1,0 +1,10 @@
+titre: Pourquoi, et pour qui
+genre: liens
+
+ressource: Linux Goffinet, Évolution de Linux | https://linux.goffinet.org/administration/introduction-a-linux/evolution-de-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Pourquoi une distribution GNU/Linux ? | https://debian-handbook.info/browse/fr-FR/stable/sect.why-gnu-linux.html | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre ordinateur Linux | https://securityinabox.org/fr/phones-and-computers/linux | français | cours | CC BY-SA
+ressource: Wikipédia, Linux | https://fr.wikipedia.org/wiki/Linux | français | article | CC BY-SA
+ressource: Wikipédia, Distribution Linux | https://fr.wikipedia.org/wiki/Distribution_Linux | français | article | CC BY-SA
+ressource: Wikipedia, Linux | https://en.wikipedia.org/wiki/Linux | anglais | article | CC BY-SA
+ressource: Wikipedia, Linux adoption | https://en.wikipedia.org/wiki/Linux_adoption | anglais | article | CC BY-SA

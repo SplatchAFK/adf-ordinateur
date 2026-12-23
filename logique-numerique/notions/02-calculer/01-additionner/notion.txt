@@ -1,0 +1,9 @@
+titre: Additionner
+genre: liens
+
+ressource: Wikilivres, Les circuits pour l'addition et la soustraction | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_pour_l'addition_et_la_soustraction | français | cours | CC BY-SA
+ressource: SparkFun, Binary | https://learn.sparkfun.com/tutorials/binary | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Four bit adder | https://rosettacode.org/wiki/Four_bit_adder | anglais | exemples | GNU FDL
+ressource: Wikipédia, Additionneur | https://fr.wikipedia.org/wiki/Additionneur | français | article | CC BY-SA
+ressource: Wikipedia, Adder (electronics) | https://en.wikipedia.org/wiki/Adder_(electronics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Carry-lookahead adder | https://en.wikipedia.org/wiki/Carry-lookahead_adder | anglais | article | CC BY-SA

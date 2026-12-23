@@ -1,0 +1,11 @@
+titre: Des messages courts
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Connect internet | https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/4-connect-internet/README.md | anglais | cours | MIT
+ressource: Wikipédia, MQTT | https://fr.wikipedia.org/wiki/MQTT | français | article | CC BY-SA
+ressource: Wikipédia, Publish-subscribe | https://fr.wikipedia.org/wiki/Publish-subscribe | français | article | CC BY-SA
+ressource: Wikipedia, MQTT | https://en.wikipedia.org/wiki/MQTT | anglais | article | CC BY-SA
+ressource: Wikipedia, Publish–subscribe pattern | https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern | anglais | article | CC BY-SA
+ressource: Wikipedia, Message broker | https://en.wikipedia.org/wiki/Message_broker | anglais | article | CC BY-SA
+ressource: Wikipedia, Constrained Application Protocol | https://en.wikipedia.org/wiki/Constrained_Application_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Message queue | https://en.wikipedia.org/wiki/Message_queue | anglais | article | CC BY-SA

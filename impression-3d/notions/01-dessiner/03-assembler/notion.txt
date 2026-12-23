@@ -1,0 +1,10 @@
+titre: Combiner des formes
+genre: liens
+
+ressource: Wikibooks, CSG Modelling | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/CSG_Modelling | anglais | cours | CC BY-SA
+ressource: Wikibooks, Transformations | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Transformations | anglais | cours | CC BY-SA
+ressource: Wikibooks, Primitive Solids | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Primitive_Solids | anglais | cours | CC BY-SA
+ressource: Wikibooks, Mathematical Functions | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Mathematical_Functions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Géométrie de construction de solides | https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie_de_construction_de_solides | français | article | CC BY-SA
+ressource: Wikipedia, Constructive solid geometry | https://en.wikipedia.org/wiki/Constructive_solid_geometry | anglais | article | CC BY-SA
+ressource: Wikipedia, Solid modeling | https://en.wikipedia.org/wiki/Solid_modeling | anglais | article | CC BY-SA

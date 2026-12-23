@@ -1,0 +1,9 @@
+titre: Compter et décaler
+genre: liens
+
+ressource: Wikilivres, Les compteurs et timers | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_compteurs_et_timers | français | cours | CC BY-SA
+ressource: Wikilivres, Les registres et mémoires adressables | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_registres_et_m%C3%A9moires_adressables | français | cours | CC BY-SA
+ressource: SparkFun, Shift Registers | https://learn.sparkfun.com/tutorials/shift-registers | anglais | cours | CC BY-SA
+ressource: Wikipédia, Registre à décalage | https://fr.wikipedia.org/wiki/Registre_%C3%A0_d%C3%A9calage | français | article | CC BY-SA
+ressource: Wikipedia, Counter (digital) | https://en.wikipedia.org/wiki/Counter_(digital) | anglais | article | CC BY-SA
+ressource: Wikipedia, Shift register | https://en.wikipedia.org/wiki/Shift_register | anglais | article | CC BY-SA

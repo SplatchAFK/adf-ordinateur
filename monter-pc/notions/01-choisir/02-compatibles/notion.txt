@@ -1,0 +1,12 @@
+titre: Des pièces qui vont ensemble
+genre: liens
+
+ressource: Wikibooks, Choosing the parts/CPU | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Choosing_the_parts/CPU | anglais | cours | CC BY-SA
+ressource: Wikibooks, Choosing the parts | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Choosing_the_parts | anglais | cours | CC BY-SA
+ressource: Wikipédia, Socket (processeur) | https://fr.wikipedia.org/wiki/Socket_(processeur) | français | article | CC BY-SA
+ressource: Wikipédia, Format ATX | https://fr.wikipedia.org/wiki/Format_ATX | français | article | CC BY-SA
+ressource: Wikipédia, Bloc d'alimentation | https://fr.wikipedia.org/wiki/Bloc_d'alimentation | français | article | CC BY-SA
+ressource: Wikipedia, CPU socket | https://en.wikipedia.org/wiki/CPU_socket | anglais | article | CC BY-SA
+ressource: Wikipedia, ATX | https://en.wikipedia.org/wiki/ATX | anglais | article | CC BY-SA
+ressource: Wikipedia, DDR5 SDRAM | https://en.wikipedia.org/wiki/DDR5_SDRAM | anglais | article | CC BY-SA
+ressource: Wikipedia, Motherboard form factor | https://en.wikipedia.org/wiki/Motherboard_form_factor | anglais | article | CC BY-SA

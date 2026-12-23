@@ -1,0 +1,11 @@
+titre: Et, ou, non en vrai
+genre: liens
+
+ressource: Wikilivres, Les portes logiques | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_portes_logiques | français | cours | CC BY-SA
+ressource: Wikiversité, Algèbre de Boole | https://fr.wikiversity.org/wiki/Logique_de_base/Alg%C3%A8bre_de_Boole | français | cours | CC BY-SA
+ressource: SparkFun, Logic Levels | https://learn.sparkfun.com/tutorials/logic-levels | anglais | cours | CC BY-SA
+ressource: SparkFun, Digital Logic | https://learn.sparkfun.com/tutorials/digital-logic | anglais | cours | CC BY-SA
+ressource: Wikipédia, Porte logique | https://fr.wikipedia.org/wiki/Porte_logique | français | article | CC BY-SA
+ressource: Wikipédia, Fonction logique NON-ET | https://fr.wikipedia.org/wiki/Fonction_logique_NON-ET | français | article | CC BY-SA
+ressource: Wikipedia, NAND logic | https://en.wikipedia.org/wiki/NAND_logic | anglais | article | CC BY-SA
+ressource: Wikipedia, Boolean algebra | https://en.wikipedia.org/wiki/Boolean_algebra | anglais | article | CC BY-SA

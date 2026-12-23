@@ -1,0 +1,11 @@
+titre: Écrire au clavier
+genre: liens
+
+ressource: Aide de GNOME, Clavier | https://help.gnome.org/gnome-help/keyboard.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Saisie de caractères spéciaux | https://help.gnome.org/gnome-help/tips-specialchars.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Utilisation d’agencements de clavier alternatifs | https://help.gnome.org/gnome-help/keyboard-layouts.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Clavier d'ordinateur | https://fr.wikipedia.org/wiki/Clavier_d'ordinateur | français | article | CC BY-SA
+ressource: Wikipédia, AZERTY | https://fr.wikipedia.org/wiki/AZERTY | français | article | CC BY-SA
+ressource: Wiki du bépo, Accueil | https://bepo.fr/wiki/Accueil | français | article | GNU FDL
+ressource: Wikipédia, Dactylographie | https://fr.wikipedia.org/wiki/Dactylographie | français | article | CC BY-SA
+ressource: Wikipedia, Touch typing | https://en.wikipedia.org/wiki/Touch_typing | anglais | article | CC BY-SA

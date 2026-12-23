@@ -1,0 +1,10 @@
+titre: Vérifier qu'il tient
+genre: liens
+
+ressource: Aide de GNOME, Vérification d’éventuels problèmes de disque dur | https://help.gnome.org/gnome-help/disk-check.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Test de la performance de votre disque dur | https://help.gnome.org/gnome-help/disk-benchmark.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Banc de test | https://fr.wikipedia.org/wiki/Banc_de_test | français | article | CC BY-SA
+ressource: Wikipedia, Self-Monitoring, Analysis and Reporting Technology | https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology | anglais | article | CC BY-SA
+ressource: Wikipedia, Stress testing (computing) | https://en.wikipedia.org/wiki/Stress_testing_(computing) | anglais | article | CC BY-SA
+ressource: ArchWiki, Benchmarking | https://wiki.archlinux.org/title/Benchmarking | anglais | référence | GNU FDL
+ressource: ArchWiki, S.M.A.R.T. | https://wiki.archlinux.org/title/S.M.A.R.T. | anglais | référence | GNU FDL

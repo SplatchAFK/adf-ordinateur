@@ -1,0 +1,10 @@
+titre: Un interrupteur qui commande
+genre: liens
+
+ressource: Wikilivres, Les transistors et portes logiques | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_transistors_et_portes_logiques | français | cours | CC BY-SA
+ressource: Wikilivres, Les portes logiques | https://fr.wikibooks.org/wiki/%C3%89lectronique/Les_portes_logiques | français | cours | CC BY-SA
+ressource: Wikipédia, Transistor | https://fr.wikipedia.org/wiki/Transistor | français | article | CC BY-SA
+ressource: Wikipédia, Fonction logique | https://fr.wikipedia.org/wiki/Fonction_logique | français | article | CC BY-SA
+ressource: Wikipédia, Complementary metal oxide semi-conductor | https://fr.wikipedia.org/wiki/Complementary_metal_oxide_semi-conductor | français | article | CC BY-SA
+ressource: Wikipedia, Logic gate | https://en.wikipedia.org/wiki/Logic_gate | anglais | article | CC BY-SA
+ressource: Wikipedia, CMOS | https://en.wikipedia.org/wiki/CMOS | anglais | article | CC BY-SA

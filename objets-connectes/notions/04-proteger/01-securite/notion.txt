@@ -1,0 +1,11 @@
+titre: Des objets bien gardés
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Keep your plant secure | https://github.com/microsoft/IoT-For-Beginners/blob/main/2-farm/lessons/6-keep-your-plant-secure/README.md | anglais | cours | MIT
+ressource: Wikipédia, Mirai (logiciel malveillant) | https://fr.wikipedia.org/wiki/Mirai_(logiciel_malveillant) | français | article | CC BY-SA
+ressource: Wikipédia, Attaque par déni de service | https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service | français | article | CC BY-SA
+ressource: Wikipedia, Mirai (malware) | https://en.wikipedia.org/wiki/Mirai_(malware) | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet of things | https://en.wikipedia.org/wiki/Internet_of_things | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet of things, Security | https://en.wikipedia.org/wiki/Internet_of_things#Security | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Network segmentation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Network_Segmentation_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Transport Layer Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

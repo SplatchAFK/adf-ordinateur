@@ -1,0 +1,11 @@
+titre: Et mes programmes Windows
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, L'émulation Windows : Wine | https://debian-handbook.info/browse/fr-FR/stable/sect.windows-emulation.html | français | cours | CC BY-SA
+ressource: Wikipédia, Wine | https://fr.wikipedia.org/wiki/Wine | français | article | CC BY-SA
+ressource: Wikipédia, Proton (logiciel) | https://fr.wikipedia.org/wiki/Proton_(logiciel) | français | article | CC BY-SA
+ressource: Wikipédia, Steam Deck | https://fr.wikipedia.org/wiki/Steam_Deck | français | article | CC BY-SA
+ressource: Wikipedia, Wine (software) | https://en.wikipedia.org/wiki/Wine_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Proton (software) | https://en.wikipedia.org/wiki/Proton_(software) | anglais | article | CC BY-SA
+ressource: ArchWiki, Wine | https://wiki.archlinux.org/title/Wine | anglais | référence | GNU FDL
+ressource: ArchWiki, Steam | https://wiki.archlinux.org/title/Steam | anglais | référence | GNU FDL

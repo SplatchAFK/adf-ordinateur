@@ -1,0 +1,10 @@
+titre: Se passer de la souris
+genre: liens
+
+ressource: Aide de GNOME, Navigation au clavier | https://help.gnome.org/gnome-help/keyboard-nav.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Clic et déplacement de la souris avec le pavé numérique | https://help.gnome.org/gnome-help/mouse-mousekeys.html.fr | français | cours | CC BY-SA
+ressource: web.dev, Curseur clavier | https://web.dev/learn/accessibility/focus?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Accessibilité numérique | https://fr.wikipedia.org/wiki/Accessibilit%C3%A9_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Keyboard shortcut | https://en.wikipedia.org/wiki/Keyboard_shortcut | anglais | article | CC BY-SA
+ressource: Wikipedia, Tab key | https://en.wikipedia.org/wiki/Tab_key | anglais | article | CC BY-SA
+ressource: Wikipedia, Focus (computing) | https://en.wikipedia.org/wiki/Focus_(computing) | anglais | article | CC BY-SA

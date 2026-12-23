@@ -1,0 +1,10 @@
+titre: Retrouver un fichier perdu
+genre: liens
+
+ressource: Aide de GNOME, Recherche d’un fichier perdu | https://help.gnome.org/gnome-help/files-lost.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Recherche de fichiers | https://help.gnome.org/gnome-help/files-search.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Restauration d’un fichier à partir de la corbeille | https://help.gnome.org/gnome-help/files-recover.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Masquage d’un fichier | https://help.gnome.org/gnome-help/files-hidden.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Corbeille (informatique) | https://fr.wikipedia.org/wiki/Corbeille_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Trash (computing) | https://en.wikipedia.org/wiki/Trash_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Desktop search | https://en.wikipedia.org/wiki/Desktop_search | anglais | article | CC BY-SA

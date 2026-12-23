@@ -1,0 +1,10 @@
+titre: Assembler et lier
+genre: liens
+
+ressource: Wikibooks, GNU assembly syntax | https://en.wikibooks.org/wiki/X86_Assembly/GNU_assembly_syntax | anglais | cours | CC BY-SA
+ressource: Wikibooks, NASM Syntax | https://en.wikibooks.org/wiki/X86_Assembly/NASM_Syntax | anglais | cours | CC BY-SA
+ressource: tldr, ld | https://github.com/tldr-pages/tldr/blob/main/pages/common/ld.md | anglais | exemples | CC BY
+ressource: Wikipédia, Netwide Assembler | https://fr.wikipedia.org/wiki/Netwide_Assembler | français | article | CC BY-SA
+ressource: Wikipédia, Édition de liens | https://fr.wikipedia.org/wiki/%C3%89dition_de_liens | français | article | CC BY-SA
+ressource: Wikipedia, Netwide Assembler | https://en.wikipedia.org/wiki/Netwide_Assembler | anglais | article | CC BY-SA
+ressource: Wikipedia, Linker (computing) | https://en.wikipedia.org/wiki/Linker_(computing) | anglais | article | CC BY-SA

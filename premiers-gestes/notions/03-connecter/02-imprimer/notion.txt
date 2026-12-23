@@ -1,0 +1,11 @@
+titre: Imprimer et brancher
+genre: liens
+
+ressource: Aide de GNOME, Impression | https://help.gnome.org/gnome-help/printing.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Configuration d’une imprimante locale | https://help.gnome.org/gnome-help/printing-setup.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Démontage d’un lecteur externe en toute sécurité | https://help.gnome.org/gnome-help/files-removedrive.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Association d’un ordinateur à un périphérique Bluetooth | https://help.gnome.org/gnome-help/bluetooth-connect-device.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Imprimante | https://fr.wikipedia.org/wiki/Imprimante | français | article | CC BY-SA
+ressource: Wikipédia, USB | https://fr.wikipedia.org/wiki/USB | français | article | CC BY-SA
+ressource: Wikipédia, Clé USB | https://fr.wikipedia.org/wiki/Cl%C3%A9_USB | français | article | CC BY-SA
+ressource: Wikipedia, USB | https://en.wikipedia.org/wiki/USB | anglais | article | CC BY-SA

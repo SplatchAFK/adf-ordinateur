@@ -1,0 +1,11 @@
+titre: Lire un capteur
+genre: liens
+
+ressource: Documentation d'Arduino, Analog input | https://docs.arduino.cc/learn/microcontrollers/analog-input/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Analog Read Serial | https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Read Analog Voltage | https://docs.arduino.cc/built-in-examples/basics/ReadAnalogVoltage/ | anglais | cours | CC BY-SA
+ressource: SparkFun, Analog to Digital Conversion | https://learn.sparkfun.com/tutorials/analog-to-digital-conversion | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Smoothing | https://docs.arduino.cc/built-in-examples/analog/Smoothing/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Capteur | https://fr.wikipedia.org/wiki/Capteur | français | article | CC BY-SA
+ressource: Wikipedia, Analog-to-digital converter | https://en.wikipedia.org/wiki/Analog-to-digital_converter | anglais | article | CC BY-SA
+ressource: Wikipedia, Voltage divider | https://en.wikipedia.org/wiki/Voltage_divider | anglais | article | CC BY-SA

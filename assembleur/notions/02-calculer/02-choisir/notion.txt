@@ -1,0 +1,10 @@
+titre: Choisir et répéter
+genre: liens
+
+ressource: Wikilivres, X86/Les branchements | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Les_branchements | français | cours | CC BY-SA
+ressource: Wikilivres, X86/Les flags | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Les_flags | français | cours | CC BY-SA
+ressource: Wikibooks, Control Flow | https://en.wikibooks.org/wiki/X86_Assembly/Control_Flow | anglais | cours | CC BY-SA
+ressource: Exercism, Conjecture de Collatz | https://exercism.org/fr/tracks/x86-64-assembly/exercises/collatz-conjecture | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/x86-64-assembly/exercises/leap | français | exercice | MIT
+ressource: Wikipedia, Branch (computer science) | https://en.wikipedia.org/wiki/Branch_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, FLAGS register | https://en.wikipedia.org/wiki/FLAGS_register | anglais | article | CC BY-SA

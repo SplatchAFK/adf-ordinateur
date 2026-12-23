@@ -1,0 +1,11 @@
+titre: Partager sans se perdre
+genre: liens
+
+ressource: Aide de GNOME, Partage de fichiers par courriel | https://help.gnome.org/gnome-help/files-share.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Partage de votre bureau | https://help.gnome.org/gnome-help/sharing-desktop.html.fr | français | cours | CC BY-SA
+ressource: Privacy Guides, Stockage cloud | https://www.privacyguides.org/fr/cloud/ | français | cours | CC BY-SA
+ressource: Wikipédia, Nextcloud | https://fr.wikipedia.org/wiki/Nextcloud | français | article | CC BY-SA
+ressource: Wikipédia, Partage de fichiers | https://fr.wikipedia.org/wiki/Partage_de_fichiers | français | article | CC BY-SA
+ressource: Wikipédia, Cloud computing | https://fr.wikipedia.org/wiki/Cloud_computing | français | article | CC BY-SA
+ressource: Wikipedia, Nextcloud | https://en.wikipedia.org/wiki/Nextcloud | anglais | article | CC BY-SA
+ressource: Wikipedia, File sharing | https://en.wikipedia.org/wiki/File_sharing | anglais | article | CC BY-SA

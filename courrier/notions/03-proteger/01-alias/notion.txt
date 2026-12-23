@@ -1,0 +1,11 @@
+titre: Plusieurs adresses
+genre: liens
+
+ressource: Privacy Guides, Alias de courrier électronique | https://www.privacyguides.org/fr/email-aliasing/ | français | cours | CC BY-SA
+ressource: Security in a Box, Sécurisez vos communications par courriel | https://securityinabox.org/fr/communication/secure-email | français | cours | CC BY-SA
+ressource: Wikipédia, Adresse électronique | https://fr.wikipedia.org/wiki/Adresse_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Wikipedia, Email alias | https://en.wikipedia.org/wiki/Email_alias | anglais | article | CC BY-SA
+ressource: Wikipedia, Disposable email address | https://en.wikipedia.org/wiki/Disposable_email_address | anglais | article | CC BY-SA
+ressource: Wikipedia, Email address | https://en.wikipedia.org/wiki/Email_address | anglais | article | CC BY-SA
+ressource: Wikipedia, Email forwarding | https://en.wikipedia.org/wiki/Email_forwarding | anglais | article | CC BY-SA
+ressource: Wikipedia, Anonymous remailer | https://en.wikipedia.org/wiki/Anonymous_remailer | anglais | article | CC BY-SA

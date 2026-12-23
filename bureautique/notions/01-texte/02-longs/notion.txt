@@ -1,0 +1,11 @@
+titre: Un long document
+genre: liens
+
+ressource: Programming Historian, Rédaction durable avec Pandoc et Markdown | https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown | français | cours | CC BY
+ressource: Wikilivres, LaTeX | https://fr.wikibooks.org/wiki/LaTeX | français | cours | CC BY-SA
+ressource: Wikipédia, Sommaire | https://fr.wikipedia.org/wiki/Sommaire | français | article | CC BY-SA
+ressource: Wikipédia, Zotero | https://fr.wikipedia.org/wiki/Zotero | français | article | CC BY-SA
+ressource: Wikipédia, LaTeX | https://fr.wikipedia.org/wiki/LaTeX | français | article | CC BY-SA
+ressource: Wikipedia, Reference management software | https://en.wikipedia.org/wiki/Reference_management_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Table of contents | https://en.wikipedia.org/wiki/Table_of_contents | anglais | article | CC BY-SA
+ressource: Wikipedia, Zotero | https://en.wikipedia.org/wiki/Zotero | anglais | article | CC BY-SA

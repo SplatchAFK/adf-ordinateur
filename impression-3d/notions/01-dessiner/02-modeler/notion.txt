@@ -1,0 +1,11 @@
+titre: Une première pièce
+genre: liens
+
+ressource: Wikibooks, First Steps | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/First_Steps | anglais | cours | CC BY-SA
+ressource: Wikibooks, OpenSCAD User Manual | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual | anglais | cours | CC BY-SA
+ressource: Wikibooks, Blender 3D: Noob to Pro | https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro | anglais | cours | CC BY-SA
+ressource: Wikipédia, OpenSCAD | https://fr.wikipedia.org/wiki/OpenSCAD | français | article | CC BY-SA
+ressource: Wikipédia, FreeCAD | https://fr.wikipedia.org/wiki/FreeCAD | français | article | CC BY-SA
+ressource: Wikipédia, Conception assistée par ordinateur | https://fr.wikipedia.org/wiki/Conception_assist%C3%A9e_par_ordinateur | français | article | CC BY-SA
+ressource: Wikipedia, OpenSCAD | https://en.wikipedia.org/wiki/OpenSCAD | anglais | article | CC BY-SA
+ressource: Wikipedia, FreeCAD | https://en.wikipedia.org/wiki/FreeCAD | anglais | article | CC BY-SA

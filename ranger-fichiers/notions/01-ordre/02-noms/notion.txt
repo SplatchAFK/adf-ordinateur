@@ -1,0 +1,9 @@
+titre: Des noms clairs
+genre: liens
+
+ressource: Aide de GNOME, Modification d’un nom de fichier ou de dossier | https://help.gnome.org/gnome-help/files-rename.html.fr | français | cours | CC BY-SA
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Wikipédia, Fichier informatique | https://fr.wikipedia.org/wiki/Fichier_informatique | français | article | CC BY-SA
+ressource: Wikipédia, ISO 8601 | https://fr.wikipedia.org/wiki/ISO_8601 | français | article | CC BY-SA
+ressource: Wikipedia, Filename | https://en.wikipedia.org/wiki/Filename | anglais | article | CC BY-SA
+ressource: Wikipedia, Batch renaming | https://en.wikipedia.org/wiki/Batch_renaming | anglais | article | CC BY-SA

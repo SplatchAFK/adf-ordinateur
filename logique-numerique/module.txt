@@ -1,0 +1,10 @@
+id: logique-numerique
+genre: cursus
+nom: Les circuits logiques
+description: Du simple interrupteur au calcul.
+version: 0.1.0
+base: 0.1.0
+groupe: portes | Des portes
+groupe: calculer | Calculer
+groupe: garder | Se souvenir
+groupe: processeur | Vers un processeur

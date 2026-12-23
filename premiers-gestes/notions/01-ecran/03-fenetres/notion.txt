@@ -1,0 +1,10 @@
+titre: Des fenêtres
+genre: liens
+
+ressource: Aide de GNOME, Fenêtres et espaces de travail | https://help.gnome.org/gnome-help/shell-windows.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Déplacement et redimensionnement des fenêtres | https://help.gnome.org/gnome-help/shell-windows-states.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Basculement entre fenêtres | https://help.gnome.org/gnome-help/shell-windows-switching.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Juxtaposition de fenêtres | https://help.gnome.org/gnome-help/shell-windows-tiled.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Fenêtre (informatique) | https://fr.wikipedia.org/wiki/Fen%C3%AAtre_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Interface graphique | https://fr.wikipedia.org/wiki/Interface_graphique | français | article | CC BY-SA
+ressource: Wikipedia, Window (computing) | https://en.wikipedia.org/wiki/Window_(computing) | anglais | article | CC BY-SA

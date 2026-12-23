@@ -1,0 +1,10 @@
+titre: Une copie ailleurs
+genre: liens
+
+ressource: Aide de GNOME, Sauvegarde de vos fichiers importants | https://help.gnome.org/gnome-help/backup-why.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Procédure de sauvegarde | https://help.gnome.org/gnome-help/backup-how.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Où stocker vos sauvegardes ? | https://help.gnome.org/gnome-help/backup-where.html.fr | français | cours | CC BY-SA
+ressource: Security in a Box, Sauvegarder et se remettre de la perte d’informations | https://securityinabox.org/fr/files/backup | français | cours | CC BY-SA
+ressource: Aide de GNOME, Fréquence des sauvegardes | https://help.gnome.org/gnome-help/backup-frequency.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Backup | https://en.wikipedia.org/wiki/Backup | anglais | article | CC BY-SA

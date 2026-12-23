@@ -1,0 +1,9 @@
+id: navigateur
+genre: cursus
+nom: Bien utiliser son navigateur
+description: Onglets, favoris, réglages et vie privée.
+version: 0.1.0
+base: 0.1.0
+groupe: usage | Bien l'utiliser
+groupe: proteger | Se protéger
+groupe: choisir | Choisir

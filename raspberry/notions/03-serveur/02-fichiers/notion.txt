@@ -1,0 +1,10 @@
+titre: Un disque pour la maison
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Partage Windows avec Samba | https://debian-handbook.info/browse/fr-FR/stable/sect.windows-file-server-with-samba.html | français | cours | CC BY-SA
+ressource: Wikipédia, Serveur de stockage en réseau | https://fr.wikipedia.org/wiki/Serveur_de_stockage_en_r%C3%A9seau | français | article | CC BY-SA
+ressource: Wikipédia, Nextcloud | https://fr.wikipedia.org/wiki/Nextcloud | français | article | CC BY-SA
+ressource: Wikipédia, Samba (informatique) | https://fr.wikipedia.org/wiki/Samba_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Network-attached storage | https://en.wikipedia.org/wiki/Network-attached_storage | anglais | article | CC BY-SA
+ressource: Wikipedia, Nextcloud | https://en.wikipedia.org/wiki/Nextcloud | anglais | article | CC BY-SA
+ressource: ArchWiki, Samba | https://wiki.archlinux.org/title/Samba | anglais | référence | GNU FDL

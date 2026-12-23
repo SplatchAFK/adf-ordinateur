@@ -1,0 +1,12 @@
+titre: Retrouver une page déjà vue
+genre: liens
+
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Exposing the Invisible, le kit, Récupération et Archivage de l'Information Depuis des Sites Web | https://kit.exposingtheinvisible.org/fr/web-archive.html | français | cours | CC BY-SA
+ressource: Wikipédia, Marque-page (informatique) | https://fr.wikipedia.org/wiki/Marque-page_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Internet Archive | https://fr.wikipedia.org/wiki/Internet_Archive | français | article | CC BY-SA
+ressource: Wikipedia, Web browsing history | https://en.wikipedia.org/wiki/Web_browsing_history | anglais | article | CC BY-SA
+ressource: Wikipedia, Address bar | https://en.wikipedia.org/wiki/Address_bar | anglais | article | CC BY-SA
+ressource: Wikipedia, Social bookmarking | https://en.wikipedia.org/wiki/Social_bookmarking | anglais | article | CC BY-SA
+ressource: Wikipedia, Wayback Machine | https://en.wikipedia.org/wiki/Wayback_Machine | anglais | article | CC BY-SA
+ressource: Wikipedia, Tab (interface) | https://en.wikipedia.org/wiki/Tab_(interface) | anglais | article | CC BY-SA

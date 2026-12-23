@@ -1,0 +1,10 @@
+titre: Trier des années de fichiers
+genre: liens
+
+ressource: Aide de GNOME, Tri des fichiers et des dossiers | https://help.gnome.org/gnome-help/files-sort.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Vérification de l’espace disque libre | https://help.gnome.org/gnome-help/disk-capacity.html.fr | français | cours | CC BY-SA
+ressource: tldr, fdupes | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/fdupes.md | français | exemples | CC BY
+ressource: tldr, ncdu | https://github.com/tldr-pages/tldr/blob/main/pages/common/ncdu.md | anglais | exemples | CC BY
+ressource: Wikipédia, Analyseur d'espace disque | https://fr.wikipedia.org/wiki/Analyseur_d'espace_disque | français | article | CC BY-SA
+ressource: Wikipedia, Disk utility | https://en.wikipedia.org/wiki/Disk_utility | anglais | article | CC BY-SA
+ressource: Wikipedia, Digital hoarding | https://en.wikipedia.org/wiki/Digital_hoarding | anglais | article | CC BY-SA

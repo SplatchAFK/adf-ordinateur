@@ -1,0 +1,10 @@
+id: objets-connectes
+genre: cursus
+nom: Objets connectés
+description: Une maison qui obéit, sans tout envoyer ailleurs.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: parler | Parler
+groupe: maison | À la maison
+groupe: proteger | Protéger

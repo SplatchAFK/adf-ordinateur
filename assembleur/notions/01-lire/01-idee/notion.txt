@@ -1,0 +1,11 @@
+titre: Un ordre à la fois
+genre: liens
+
+ressource: Wikilivres, X86/Introduction | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Langage machine et assembleur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Langage_machine_et_assembleur | français | cours | CC BY-SA
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/X86_Assembly/Introduction | anglais | cours | CC BY-SA
+ressource: pwn.college, Computing 101. | https://pwn.college/computing-101/ | anglais | exercice | BSD
+ressource: Learn X in Y minutes, MIPS Assembly | https://learnxinyminutes.com/mips/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Assembleur | https://fr.wikipedia.org/wiki/Assembleur | français | article | CC BY-SA
+ressource: Wikipédia, Langage machine | https://fr.wikipedia.org/wiki/Langage_machine | français | article | CC BY-SA
+ressource: Wikipedia, Assembly language | https://en.wikipedia.org/wiki/Assembly_language | anglais | article | CC BY-SA

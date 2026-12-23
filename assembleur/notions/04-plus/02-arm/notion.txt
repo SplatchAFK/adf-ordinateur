@@ -1,0 +1,11 @@
+titre: Un autre processeur
+genre: liens
+
+ressource: Wikilivres, Les jeux d'instructions | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_jeux_d'instructions | français | cours | CC BY-SA
+ressource: Learn X in Y minutes, MIPS Assembly | https://learnxinyminutes.com/mips/ | anglais | exemples | CC BY-SA
+ressource: Wikipédia, Architecture ARM | https://fr.wikipedia.org/wiki/Architecture_ARM | français | article | CC BY-SA
+ressource: Wikipédia, RISC-V | https://fr.wikipedia.org/wiki/RISC-V | français | article | CC BY-SA
+ressource: Wikipédia, Processeur à jeu d'instructions réduit | https://fr.wikipedia.org/wiki/Processeur_%C3%A0_jeu_d'instructions_r%C3%A9duit | français | article | CC BY-SA
+ressource: Wikipedia, ARM architecture family | https://en.wikipedia.org/wiki/ARM_architecture_family | anglais | article | CC BY-SA
+ressource: Wikipedia, RISC-V | https://en.wikipedia.org/wiki/RISC-V | anglais | article | CC BY-SA
+ressource: Wikipedia, Reduced instruction set computer | https://en.wikipedia.org/wiki/Reduced_instruction_set_computer | anglais | article | CC BY-SA

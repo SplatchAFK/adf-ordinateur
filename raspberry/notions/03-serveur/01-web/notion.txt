@@ -1,0 +1,10 @@
+titre: Des pages chez toi
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Serveur web (HTTP) | https://debian-handbook.info/browse/fr-FR/stable/sect.http-web-server.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation Linux | https://fr.wikibooks.org/wiki/Apache/Installation_Linux | français | cours | CC BY-SA
+ressource: Wikipédia, Auto-hébergement (Internet) | https://fr.wikipedia.org/wiki/Auto-h%C3%A9bergement_(Internet) | français | article | CC BY-SA
+ressource: Wikipédia, Nginx | https://fr.wikipedia.org/wiki/Nginx | français | article | CC BY-SA
+ressource: Wikipedia, Self-hosting (network) | https://en.wikipedia.org/wiki/Self-hosting_(network) | anglais | article | CC BY-SA
+ressource: Documentation de Python, http.server --- serveurs HTTP | https://docs.python.org/fr/3.11/library/http.server.html | français | référence | PSF
+ressource: ArchWiki, Nginx | https://wiki.archlinux.org/title/Nginx | anglais | référence | GNU FDL

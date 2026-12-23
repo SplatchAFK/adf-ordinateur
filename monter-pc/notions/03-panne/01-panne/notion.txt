@@ -1,0 +1,10 @@
+titre: Trouver pourquoi
+genre: liens
+
+ressource: Aide de GNOME, Matériel et pilotes | https://help.gnome.org/gnome-help/hardware.html.fr | français | cours | CC BY-SA
+ressource: Wikibooks, Assembly | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Assembly | anglais | cours | CC BY-SA
+ressource: Wikipédia, Memtest86 | https://fr.wikipedia.org/wiki/Memtest86 | français | article | CC BY-SA
+ressource: Wikipedia, Power-on self-test | https://en.wikipedia.org/wiki/Power-on_self-test | anglais | article | CC BY-SA
+ressource: Wikipedia, Troubleshooting | https://en.wikipedia.org/wiki/Troubleshooting | anglais | article | CC BY-SA
+ressource: Wikipedia, MemTest86 | https://en.wikipedia.org/wiki/MemTest86 | anglais | article | CC BY-SA
+ressource: ArchWiki, Stress testing | https://wiki.archlinux.org/title/Stress_testing | anglais | référence | GNU FDL

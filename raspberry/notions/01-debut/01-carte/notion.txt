@@ -1,0 +1,11 @@
+titre: Un ordinateur grand comme une carte
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Raspbian | https://debian-handbook.info/browse/fr-FR/stable/sect.raspbian.html | français | cours | CC BY-SA
+ressource: SparkFun, Raspberry Pi 4 Kit Hookup Guide | https://learn.sparkfun.com/tutorials/raspberry-pi-4-kit-hookup-guide | anglais | cours | CC BY-SA
+ressource: Wikipédia, Raspberry Pi | https://fr.wikipedia.org/wiki/Raspberry_Pi | français | article | CC BY-SA
+ressource: Wikipédia, Ordinateur à carte unique | https://fr.wikipedia.org/wiki/Ordinateur_%C3%A0_carte_unique | français | article | CC BY-SA
+ressource: Wikipedia, Raspberry Pi | https://en.wikipedia.org/wiki/Raspberry_Pi | anglais | article | CC BY-SA
+ressource: Wikipedia, Single-board computer | https://en.wikipedia.org/wiki/Single-board_computer | anglais | article | CC BY-SA
+ressource: Documentation du Raspberry Pi, Setting up.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/getting-started/setting-up.adoc | anglais | référence | CC BY-SA
+ressource: ArchWiki, Arch Linux Code of Conduct | https://wiki.archlinux.org/title/Raspberry_Pi | anglais | référence | GNU FDL

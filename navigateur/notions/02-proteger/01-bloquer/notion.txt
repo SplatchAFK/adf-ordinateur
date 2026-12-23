@@ -1,0 +1,11 @@
+titre: Bloquer ce qui te suit
+genre: liens
+
+ressource: Privacy Guides, Extensions de navigateur | https://www.privacyguides.org/fr/browser-extensions/ | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Qu’est-ce que la prise d’empreintes digitales ? | https://ssd.eff.org/fr/module/qu-est-ce-que-la-prise-d-empreintes-digitales | français | cours | CC BY
+ressource: Exposing the Invisible, le kit, Ad.watch: Investiguer sur les Publicités Politiques sur Facebook | https://kit.exposingtheinvisible.org/fr/ad-watch.html | français | cours | CC BY-SA
+ressource: Wikipédia, UBlock Origin | https://fr.wikipedia.org/wiki/UBlock_Origin | français | article | CC BY-SA
+ressource: Wikipédia, Logiciel antipub | https://fr.wikipedia.org/wiki/Logiciel_antipub | français | article | CC BY-SA
+ressource: Wikipedia, UBlock Origin | https://en.wikipedia.org/wiki/UBlock_Origin | anglais | article | CC BY-SA
+ressource: Wikipedia, Ad blocking | https://en.wikipedia.org/wiki/Ad_blocking | anglais | article | CC BY-SA

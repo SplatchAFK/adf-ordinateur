@@ -1,0 +1,10 @@
+titre: Ce qui est dangereux
+genre: liens
+
+ressource: SparkFun, Alternating Current (AC) vs. Direct Current (DC) | https://learn.sparkfun.com/tutorials/alternating-current-ac-vs-direct-current-dc | anglais | cours | CC BY-SA
+ressource: Wikipédia, Basse tension | https://fr.wikipedia.org/wiki/Basse_tension | français | article | CC BY-SA
+ressource: Wikipédia, Terre (électricité) | https://fr.wikipedia.org/wiki/Terre_(%C3%A9lectricit%C3%A9) | français | article | CC BY-SA
+ressource: Wikipédia, Disjoncteur | https://fr.wikipedia.org/wiki/Disjoncteur | français | article | CC BY-SA
+ressource: Wikipedia, Electrical injury | https://en.wikipedia.org/wiki/Electrical_injury | anglais | article | CC BY-SA
+ressource: Wikipedia, High voltage | https://en.wikipedia.org/wiki/High_voltage | anglais | article | CC BY-SA
+ressource: Wikipedia, Extra-low voltage | https://en.wikipedia.org/wiki/Extra-low_voltage | anglais | article | CC BY-SA

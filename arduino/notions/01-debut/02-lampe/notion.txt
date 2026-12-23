@@ -1,0 +1,10 @@
+titre: Faire clignoter une lampe
+genre: liens
+
+ressource: Documentation d'Arduino, Blink | https://docs.arduino.cc/built-in-examples/basics/Blink/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Fade | https://docs.arduino.cc/built-in-examples/basics/Fade/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Sketches | https://docs.arduino.cc/learn/programming/sketches/ | anglais | cours | CC BY-SA
+ressource: SparkFun, Light-Emitting Diodes (LEDs) | https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Blink Without Delay | https://docs.arduino.cc/built-in-examples/digital/BlinkWithoutDelay/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Diode électroluminescente | https://fr.wikipedia.org/wiki/Diode_%C3%A9lectroluminescente | français | article | CC BY-SA
+ressource: Wikipedia, Light-emitting diode | https://en.wikipedia.org/wiki/Light-emitting_diode | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Diodes et transistors
+genre: liens
+
+ressource: Wikilivres, Les diodes et jonctions PN | https://fr.wikibooks.org/wiki/%C3%89lectronique/Les_diodes_et_jonctions_PN | français | cours | CC BY-SA
+ressource: Wikilivres, Les transistors bipolaires | https://fr.wikibooks.org/wiki/%C3%89lectronique/Les_transistors_bipolaires | français | cours | CC BY-SA
+ressource: SparkFun, Diodes | https://learn.sparkfun.com/tutorials/diodes | anglais | cours | CC BY-SA
+ressource: SparkFun, Transistors | https://learn.sparkfun.com/tutorials/transistors | anglais | cours | CC BY-SA
+ressource: SparkFun, Light-Emitting Diodes (LEDs) | https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds | anglais | cours | CC BY-SA
+ressource: Wikipédia, Diode | https://fr.wikipedia.org/wiki/Diode | français | article | CC BY-SA
+ressource: Wikipédia, Transistor | https://fr.wikipedia.org/wiki/Transistor | français | article | CC BY-SA
+ressource: Wikipedia, Transistor | https://en.wikipedia.org/wiki/Transistor | anglais | article | CC BY-SA

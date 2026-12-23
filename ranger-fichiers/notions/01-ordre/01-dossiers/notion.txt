@@ -1,0 +1,11 @@
+titre: Des dossiers qui ont un sens
+genre: liens
+
+ressource: Aide de GNOME, Consultation de vos fichiers et dossiers | https://help.gnome.org/gnome-help/files-browse.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Tri des fichiers et des dossiers | https://help.gnome.org/gnome-help/files-sort.html.fr | français | cours | CC BY-SA
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Aide de GNOME, Modification des signets d’un dossier | https://help.gnome.org/gnome-help/nautilus-bookmarks-edit.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Arborescence | https://fr.wikipedia.org/wiki/Arborescence | français | article | CC BY-SA
+ressource: Wikipédia, Répertoire (informatique) | https://fr.wikipedia.org/wiki/R%C3%A9pertoire_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Directory structure | https://en.wikipedia.org/wiki/Directory_structure | anglais | article | CC BY-SA
+ressource: Wikipedia, Information architecture | https://en.wikipedia.org/wiki/Information_architecture | anglais | article | CC BY-SA

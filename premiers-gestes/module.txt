@@ -1,0 +1,9 @@
+id: premiers-gestes
+genre: cursus
+nom: Premiers gestes
+description: Fichiers, fenêtres, clavier : partir du tout début.
+version: 0.1.0
+base: 0.1.0
+groupe: ecran | Devant l'écran
+groupe: fichiers | Ses fichiers
+groupe: connecter | Se connecter

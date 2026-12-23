@@ -1,0 +1,9 @@
+titre: Des pièces qui s'emboîtent
+genre: liens
+
+ressource: Wikibooks, General | https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/General | anglais | cours | CC BY-SA
+ressource: Wikipédia, Pied à coulisse | https://fr.wikipedia.org/wiki/Pied_%C3%A0_coulisse | français | article | CC BY-SA
+ressource: Wikipédia, Ajustement (mécanique) | https://fr.wikipedia.org/wiki/Ajustement_(m%C3%A9canique) | français | article | CC BY-SA
+ressource: Wikipedia, Calipers | https://en.wikipedia.org/wiki/Calipers | anglais | article | CC BY-SA
+ressource: Wikipedia, Engineering tolerance | https://en.wikipedia.org/wiki/Engineering_tolerance | anglais | article | CC BY-SA
+ressource: Wikipedia, Engineering fit | https://en.wikipedia.org/wiki/Engineering_fit | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Lequel choisir
+genre: liens
+
+ressource: Privacy Guides, Navigateurs de Bureau | https://www.privacyguides.org/fr/desktop-browsers/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Navigateurs mobiles | https://www.privacyguides.org/fr/mobile-browsers/ | français | cours | CC BY-SA
+ressource: Security in a Box, Outils liés | https://securityinabox.org/fr/internet-connection/tools | français | cours | CC BY-SA
+ressource: Wikipédia, Mozilla Firefox | https://fr.wikipedia.org/wiki/Mozilla_Firefox | français | article | CC BY-SA
+ressource: Wikipédia, Chromium | https://fr.wikipedia.org/wiki/Chromium | français | article | CC BY-SA
+ressource: Wikipédia, Moteur de rendu web | https://fr.wikipedia.org/wiki/Moteur_de_rendu_web | français | article | CC BY-SA
+ressource: Wikipedia, Browser engine | https://en.wikipedia.org/wiki/Browser_engine | anglais | article | CC BY-SA
+ressource: Wikipedia, Usage share of web browsers | https://en.wikipedia.org/wiki/Usage_share_of_web_browsers | anglais | article | CC BY-SA

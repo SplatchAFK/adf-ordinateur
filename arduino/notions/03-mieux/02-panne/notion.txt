@@ -1,0 +1,10 @@
+titre: Quand rien ne marche
+genre: liens
+
+ressource: Documentation d'Arduino, Debugging | https://docs.arduino.cc/learn/microcontrollers/debugging/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Troubleshooting sketches | https://docs.arduino.cc/learn/starting-guide/troubleshooting-sketches/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, 5v 3v3 | https://docs.arduino.cc/learn/microcontrollers/5v-3v3/ | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Multimeter basics | https://docs.arduino.cc/learn/electronics/multimeter-basics/ | anglais | cours | CC BY-SA
+ressource: SparkFun, How to Use a Multimeter | https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter | anglais | cours | CC BY-SA
+ressource: Wikipedia, Debugging | https://en.wikipedia.org/wiki/Debugging | anglais | article | CC BY-SA
+ressource: Wikipedia, In-system programming | https://en.wikipedia.org/wiki/In-system_programming | anglais | article | CC BY-SA

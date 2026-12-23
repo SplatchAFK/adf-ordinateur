@@ -1,0 +1,10 @@
+titre: Aller vite
+genre: liens
+
+ressource: Wikilivres, X86/Optimisation des performances | https://fr.wikibooks.org/wiki/Programmation_Assembleur/x86/Optimisation_des_performances | français | cours | CC BY-SA
+ressource: Wikilivres, Le pipeline | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_pipeline | français | cours | CC BY-SA
+ressource: Wikibooks, SSE | https://en.wikibooks.org/wiki/X86_Assembly/SSE | anglais | cours | CC BY-SA
+ressource: Wikipédia, Single instruction multiple data | https://fr.wikipedia.org/wiki/Single_instruction_multiple_data | français | article | CC BY-SA
+ressource: Wikipedia, Single instruction, multiple data | https://en.wikipedia.org/wiki/Single_instruction,_multiple_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Instruction pipelining | https://en.wikipedia.org/wiki/Instruction_pipelining | anglais | article | CC BY-SA
+ressource: Wikipedia, Advanced Vector Extensions | https://en.wikipedia.org/wiki/Advanced_Vector_Extensions | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Quel bureau
+genre: liens
+
+ressource: Linux Goffinet, Environnements de bureau Linux | https://linux.goffinet.org/administration/introduction-a-linux/environnements-de-bureau/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Bureaux graphiques | https://debian-handbook.info/browse/fr-FR/stable/sect.graphical-desktops.html | français | cours | CC BY-SA
+ressource: Wikipédia, GNOME | https://fr.wikipedia.org/wiki/GNOME | français | article | CC BY-SA
+ressource: Wikipédia, KDE | https://fr.wikipedia.org/wiki/KDE | français | article | CC BY-SA
+ressource: Wikipédia, Xfce | https://fr.wikipedia.org/wiki/Xfce | français | article | CC BY-SA
+ressource: Wikipédia, Environnement de bureau | https://fr.wikipedia.org/wiki/Environnement_de_bureau | français | article | CC BY-SA
+ressource: Wikipedia, Desktop environment | https://en.wikipedia.org/wiki/Desktop_environment | anglais | article | CC BY-SA

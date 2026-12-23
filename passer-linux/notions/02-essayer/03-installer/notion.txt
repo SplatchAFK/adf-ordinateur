@@ -1,0 +1,9 @@
+titre: L'installer
+genre: liens
+
+ressource: Linux Goffinet, Installation Linux Debian | https://linux.goffinet.org/administration/introduction-a-linux/installation-linux-debian/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Étapes du programme d'installation | https://debian-handbook.info/browse/fr-FR/stable/sect.installation-steps.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Après le premier démarrage | https://debian-handbook.info/browse/fr-FR/stable/sect.after-first-boot.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Installation | français | cours | CC BY-SA
+ressource: Wikipédia, Debian | https://fr.wikipedia.org/wiki/Debian | français | article | CC BY-SA
+ressource: ArchWiki, Installation guide | https://wiki.archlinux.org/title/Installation_guide | anglais | référence | GNU FDL

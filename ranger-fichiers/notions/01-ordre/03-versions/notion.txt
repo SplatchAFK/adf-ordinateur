@@ -1,0 +1,10 @@
+titre: Plusieurs versions d'un document
+genre: liens
+
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Wikilivres, Principes | https://fr.wikibooks.org/wiki/Git/Principes | français | cours | CC BY-SA
+ressource: Wikipédia, Gestion de versions | https://fr.wikipedia.org/wiki/Gestion_de_versions | français | article | CC BY-SA
+ressource: Wikipédia, Gestion électronique des documents | https://fr.wikipedia.org/wiki/Gestion_%C3%A9lectronique_des_documents | français | article | CC BY-SA
+ressource: Wikipedia, Version control | https://en.wikipedia.org/wiki/Version_control | anglais | article | CC BY-SA
+ressource: Wikipedia, Versioning file system | https://en.wikipedia.org/wiki/Versioning_file_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Document management system | https://en.wikipedia.org/wiki/Document_management_system | anglais | article | CC BY-SA

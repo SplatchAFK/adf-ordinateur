@@ -1,0 +1,10 @@
+titre: Installer des programmes
+genre: liens
+
+ressource: Linux Goffinet, Paquets Linux | https://linux.goffinet.org/administration/installation-logiciels/paquets-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Frontaux : aptitude, synaptic | https://debian-handbook.info/browse/fr-FR/stable/sect.apt-frontends.html | français | cours | CC BY-SA
+ressource: Wikilivres, Installation de nouveaux logiciels | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/Installation_de_nouveaux_logiciels | français | cours | CC BY-SA
+ressource: tldr, apt | https://github.com/tldr-pages/tldr/blob/main/pages.fr/linux/apt.md | français | exemples | CC BY
+ressource: Wikipédia, Advanced Package Tool | https://fr.wikipedia.org/wiki/Advanced_Package_Tool | français | article | CC BY-SA
+ressource: Wikipédia, Flatpak | https://fr.wikipedia.org/wiki/Flatpak | français | article | CC BY-SA
+ressource: Wikipedia, Flatpak | https://en.wikipedia.org/wiki/Flatpak | anglais | article | CC BY-SA

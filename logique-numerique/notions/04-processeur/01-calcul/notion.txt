@@ -1,0 +1,10 @@
+titre: L'unité de calcul
+genre: liens
+
+ressource: Wikilivres, Les circuits pour l'addition et la soustraction | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_pour_l'addition_et_la_soustraction | français | cours | CC BY-SA
+ressource: Wikilivres, Le chemin de données | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_chemin_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Wikipédia, Unité arithmétique et logique | https://fr.wikipedia.org/wiki/Unit%C3%A9_arithm%C3%A9tique_et_logique | français | article | CC BY-SA
+ressource: Wikipédia, Processeur | https://fr.wikipedia.org/wiki/Processeur | français | article | CC BY-SA
+ressource: Wikipedia, Arithmetic logic unit | https://en.wikipedia.org/wiki/Arithmetic_logic_unit | anglais | article | CC BY-SA
+ressource: Wikipedia, Datapath | https://en.wikipedia.org/wiki/Datapath | anglais | article | CC BY-SA
+ressource: Wikipedia, 74181 | https://en.wikipedia.org/wiki/74181 | anglais | article | CC BY-SA

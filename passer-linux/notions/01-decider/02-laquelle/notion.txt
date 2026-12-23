@@ -1,0 +1,11 @@
+titre: Quelle distribution
+genre: liens
+
+ressource: Linux Goffinet, Distributions Linux et cycles de maintenance | https://linux.goffinet.org/administration/introduction-a-linux/distributions-linux-et-cycles-de-maintenance/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Ubuntu | https://debian-handbook.info/browse/fr-FR/stable/sect.ubuntu.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Linux Mint | https://debian-handbook.info/browse/fr-FR/stable/sect.linux-mint.html | français | cours | CC BY-SA
+ressource: Privacy Guides, Bureau/PC | https://www.privacyguides.org/fr/desktop/ | français | cours | CC BY-SA
+ressource: Wikipédia, Ubuntu (système d'exploitation) | https://fr.wikipedia.org/wiki/Ubuntu_(syst%C3%A8me_d'exploitation) | français | article | CC BY-SA
+ressource: Wikipédia, Linux Mint | https://fr.wikipedia.org/wiki/Linux_Mint | français | article | CC BY-SA
+ressource: Wikipédia, Debian | https://fr.wikipedia.org/wiki/Debian | français | article | CC BY-SA
+ressource: Wikipedia, Comparison of Linux distributions | https://en.wikipedia.org/wiki/Comparison_of_Linux_distributions | anglais | article | CC BY-SA

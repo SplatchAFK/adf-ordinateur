@@ -1,0 +1,10 @@
+titre: Une présentation claire
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Communication | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/4-Data-Science-Lifecycle/16-communication/README.md | anglais | cours | MIT
+ressource: Wikipédia, LibreOffice | https://fr.wikipedia.org/wiki/LibreOffice | français | article | CC BY-SA
+ressource: Wikipédia, Présentation assistée par ordinateur | https://fr.wikipedia.org/wiki/Pr%C3%A9sentation_assist%C3%A9e_par_ordinateur | français | article | CC BY-SA
+ressource: Wikipedia, Presentation | https://en.wikipedia.org/wiki/Presentation | anglais | article | CC BY-SA
+ressource: Wikipedia, PechaKucha | https://en.wikipedia.org/wiki/PechaKucha | anglais | article | CC BY-SA
+ressource: Wikipedia, Microsoft PowerPoint | https://en.wikipedia.org/wiki/Microsoft_PowerPoint | anglais | article | CC BY-SA
+ressource: Wikipedia, Presentation slide | https://en.wikipedia.org/wiki/Presentation_slide | anglais | article | CC BY-SA

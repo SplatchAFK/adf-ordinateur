@@ -1,0 +1,11 @@
+titre: Le bon format
+genre: liens
+
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: tldr, pandoc | https://github.com/tldr-pages/tldr/blob/main/pages/common/pandoc.md | anglais | exemples | CC BY
+ressource: Wikipédia, Portable Document Format | https://fr.wikipedia.org/wiki/Portable_Document_Format | français | article | CC BY-SA
+ressource: Wikipédia, OpenDocument | https://fr.wikipedia.org/wiki/OpenDocument | français | article | CC BY-SA
+ressource: Wikipédia, Format ouvert | https://fr.wikipedia.org/wiki/Format_ouvert | français | article | CC BY-SA
+ressource: Wikipédia, Office Open XML | https://fr.wikipedia.org/wiki/Office_Open_XML | français | article | CC BY-SA
+ressource: Wikipedia, PDF | https://en.wikipedia.org/wiki/PDF | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenDocument | https://en.wikipedia.org/wiki/OpenDocument | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Onglets et favoris
+genre: liens
+
+ressource: MDN, Comment les navigateurs chargent les sites web | https://developer.mozilla.org/fr/docs/Learn_web_development/Getting_started/Web_standards/How_browsers_load_websites | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Navigateur web | https://fr.wikipedia.org/wiki/Navigateur_web | français | article | CC BY-SA
+ressource: Wikipédia, Onglet (informatique) | https://fr.wikipedia.org/wiki/Onglet_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Marque-page (informatique) | https://fr.wikipedia.org/wiki/Marque-page_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Web browser | https://en.wikipedia.org/wiki/Web_browser | anglais | article | CC BY-SA
+ressource: Wikipedia, Tab (interface) | https://en.wikipedia.org/wiki/Tab_(interface) | anglais | article | CC BY-SA
+ressource: Wikipedia, Bookmark (World Wide Web) | https://en.wikipedia.org/wiki/Bookmark_(World_Wide_Web) | anglais | article | CC BY-SA

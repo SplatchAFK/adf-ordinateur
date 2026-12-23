@@ -1,0 +1,10 @@
+titre: Les styles, une fois pour toutes
+genre: liens
+
+ressource: Programming Historian, Rédaction durable avec Pandoc et Markdown | https://programminghistorian.org/fr/lecons/redaction-durable-avec-pandoc-et-markdown | français | cours | CC BY
+ressource: Wikipédia, LibreOffice Writer | https://fr.wikipedia.org/wiki/LibreOffice_Writer | français | article | CC BY-SA
+ressource: Wikipédia, Traitement de texte | https://fr.wikipedia.org/wiki/Traitement_de_texte | français | article | CC BY-SA
+ressource: Wikipédia, What you see is what you get | https://fr.wikipedia.org/wiki/What_you_see_is_what_you_get | français | article | CC BY-SA
+ressource: Wikipedia, Style sheet (desktop publishing) | https://en.wikipedia.org/wiki/Style_sheet_(desktop_publishing) | anglais | article | CC BY-SA
+ressource: Wikipedia, LibreOffice Writer | https://en.wikipedia.org/wiki/LibreOffice_Writer | anglais | article | CC BY-SA
+ressource: Wikipedia, WYSIWYM | https://en.wikipedia.org/wiki/WYSIWYM | anglais | article | CC BY-SA

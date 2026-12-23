@@ -1,0 +1,10 @@
+titre: Garder ton ancien système
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Étapes du programme d'installation | https://debian-handbook.info/browse/fr-FR/stable/sect.installation-steps.html | français | cours | CC BY-SA
+ressource: Aide de GNOME, Sauvegarde de vos fichiers importants | https://help.gnome.org/gnome-help/backup-why.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Multiboot | https://fr.wikipedia.org/wiki/Multiboot | français | article | CC BY-SA
+ressource: Wikipédia, Partition (informatique) | https://fr.wikipedia.org/wiki/Partition_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Multi-booting | https://en.wikipedia.org/wiki/Multi-booting | anglais | article | CC BY-SA
+ressource: Wikipedia, Disk partitioning | https://en.wikipedia.org/wiki/Disk_partitioning | anglais | article | CC BY-SA
+ressource: ArchWiki, Dual boot with Windows | https://wiki.archlinux.org/title/Dual_boot_with_Windows | anglais | référence | GNU FDL

@@ -1,0 +1,9 @@
+id: ranger-fichiers
+genre: cursus
+nom: Ranger ses fichiers
+description: Un endroit pour chaque chose, et des noms clairs.
+version: 0.1.0
+base: 0.1.0
+groupe: ordre | Un ordre
+groupe: menage | Le ménage
+groupe: garder | Garder

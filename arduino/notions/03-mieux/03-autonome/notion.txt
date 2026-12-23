@@ -1,0 +1,10 @@
+titre: Sans fil ni ordinateur
+genre: liens
+
+ressource: Documentation d'Arduino, Low power | https://docs.arduino.cc/learn/electronics/low-power/ | anglais | cours | CC BY-SA
+ressource: SparkFun, How to Power a Project | https://learn.sparkfun.com/tutorials/how-to-power-a-project | anglais | cours | CC BY-SA
+ressource: SparkFun, Battery Technologies | https://learn.sparkfun.com/tutorials/battery-technologies | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Power tree | https://docs.arduino.cc/learn/electronics/power-tree/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Chien de garde (informatique) | https://fr.wikipedia.org/wiki/Chien_de_garde_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Watchdog timer | https://en.wikipedia.org/wiki/Watchdog_timer | anglais | article | CC BY-SA
+ressource: Wikipedia, Low-power electronics | https://en.wikipedia.org/wiki/Low-power_electronics | anglais | article | CC BY-SA

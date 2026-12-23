@@ -1,0 +1,10 @@
+titre: Premier démarrage
+genre: liens
+
+ressource: Wikilivres, Le démarrage de l'ordinateur | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_d%C3%A9marrage_de_l'ordinateur | français | cours | CC BY-SA
+ressource: Wikibooks, Software | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Software | anglais | cours | CC BY-SA
+ressource: Wikipédia, UEFI | https://fr.wikipedia.org/wiki/UEFI | français | article | CC BY-SA
+ressource: Wikipédia, BIOS (informatique) | https://fr.wikipedia.org/wiki/BIOS_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Power-on self-test (informatique) | https://fr.wikipedia.org/wiki/Power-on_self-test_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, UEFI | https://en.wikipedia.org/wiki/UEFI | anglais | article | CC BY-SA
+ressource: Wikipedia, Power-on self-test | https://en.wikipedia.org/wiki/Power-on_self-test | anglais | article | CC BY-SA

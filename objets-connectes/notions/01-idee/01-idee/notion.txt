@@ -1,0 +1,10 @@
+titre: Un objet qui parle
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Introduction to iot | https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/1-introduction-to-iot/README.md | anglais | cours | MIT
+ressource: Microsoft, IoT for Beginners, Deeper dive | https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/2-deeper-dive/README.md | anglais | cours | MIT
+ressource: Wikipédia, Internet des objets | https://fr.wikipedia.org/wiki/Internet_des_objets | français | article | CC BY-SA
+ressource: Wikipédia, Domotique | https://fr.wikipedia.org/wiki/Domotique | français | article | CC BY-SA
+ressource: Wikipedia, Internet of things | https://en.wikipedia.org/wiki/Internet_of_things | anglais | article | CC BY-SA
+ressource: Wikipedia, Home automation | https://en.wikipedia.org/wiki/Home_automation | anglais | article | CC BY-SA
+ressource: Wikipedia, Smart device | https://en.wikipedia.org/wiki/Smart_device | anglais | article | CC BY-SA

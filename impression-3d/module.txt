@@ -1,0 +1,9 @@
+id: impression-3d
+genre: cursus
+nom: L'impression 3D
+description: Dessiner un objet, puis le tenir dans la main.
+version: 0.1.0
+base: 0.1.0
+groupe: dessiner | Dessiner
+groupe: imprimer | Imprimer
+groupe: partager | Partager

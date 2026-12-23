@@ -1,0 +1,9 @@
+id: electricite
+genre: cursus
+nom: Les bases de l'électronique
+description: Tension, courant, résistance : trois mots qui expliquent tout.
+version: 0.1.0
+base: 0.1.0
+groupe: mots | Trois mots
+groupe: pieces | Les pièces
+groupe: faire | Faire

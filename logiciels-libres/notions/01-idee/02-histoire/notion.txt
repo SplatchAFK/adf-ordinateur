@@ -1,0 +1,10 @@
+titre: D'où ça vient
+genre: liens
+
+ressource: Linux Goffinet, Évolution de Linux | https://linux.goffinet.org/administration/introduction-a-linux/evolution-de-linux/ | français | cours | CC BY-SA
+ressource: Wikipédia, Histoire du logiciel libre | https://fr.wikipedia.org/wiki/Histoire_du_logiciel_libre | français | article | CC BY-SA
+ressource: Wikipédia, Projet GNU | https://fr.wikipedia.org/wiki/Projet_GNU | français | article | CC BY-SA
+ressource: Wikipédia, Linus Torvalds | https://fr.wikipedia.org/wiki/Linus_Torvalds | français | article | CC BY-SA
+ressource: Wikipédia, La Cathédrale et le Bazar | https://fr.wikipedia.org/wiki/La_Cath%C3%A9drale_et_le_Bazar | français | article | CC BY-SA
+ressource: Wikipedia, History of free and open-source software | https://en.wikipedia.org/wiki/History_of_free_and_open-source_software | anglais | article | CC BY-SA
+ressource: Wikipedia, The Cathedral and the Bazaar | https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar | anglais | article | CC BY-SA

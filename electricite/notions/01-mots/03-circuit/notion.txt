@@ -1,0 +1,10 @@
+titre: Un circuit
+genre: liens
+
+ressource: SparkFun, What is a Circuit? | https://learn.sparkfun.com/tutorials/what-is-a-circuit | anglais | cours | CC BY-SA
+ressource: SparkFun, Series and Parallel Circuits | https://learn.sparkfun.com/tutorials/series-and-parallel-circuits | anglais | cours | CC BY-SA
+ressource: Wikipédia, Circuit électrique | https://fr.wikipedia.org/wiki/Circuit_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipédia, Lois de Kirchhoff | https://fr.wikipedia.org/wiki/Lois_de_Kirchhoff | français | article | CC BY-SA
+ressource: Wikipédia, Court-circuit | https://fr.wikipedia.org/wiki/Court-circuit | français | article | CC BY-SA
+ressource: Wikipedia, Series and parallel circuits | https://en.wikipedia.org/wiki/Series_and_parallel_circuits | anglais | article | CC BY-SA
+ressource: Wikipedia, Kirchhoff's circuit laws | https://en.wikipedia.org/wiki/Kirchhoff's_circuit_laws | anglais | article | CC BY-SA

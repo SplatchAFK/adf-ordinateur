@@ -1,0 +1,10 @@
+titre: Moins de portes
+genre: liens
+
+ressource: Wikiversité, Tableau de Karnaugh | https://fr.wikiversity.org/wiki/Logique_de_base/Tableau_de_Karnaugh | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Tableau de Karnaugh 2 | https://fr.wikiversity.org/wiki/Logique_de_base/Exercices/Tableau_de_Karnaugh_2 | français | exercice | CC BY-SA
+ressource: Wikipédia, Table de Karnaugh | https://fr.wikipedia.org/wiki/Table_de_Karnaugh | français | article | CC BY-SA
+ressource: Wikipédia, Méthode de Quine-Mc Cluskey | https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Quine-Mc_Cluskey | français | article | CC BY-SA
+ressource: Wikipedia, Karnaugh map | https://en.wikipedia.org/wiki/Karnaugh_map | anglais | article | CC BY-SA
+ressource: Wikipedia, Logic optimization | https://en.wikipedia.org/wiki/Logic_optimization | anglais | article | CC BY-SA
+ressource: Wikipedia, Quine–McCluskey algorithm | https://en.wikipedia.org/wiki/Quine%E2%80%93McCluskey_algorithm | anglais | article | CC BY-SA

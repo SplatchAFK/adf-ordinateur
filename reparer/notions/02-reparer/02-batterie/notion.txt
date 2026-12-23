@@ -1,0 +1,9 @@
+titre: Une batterie fatiguée
+genre: liens
+
+ressource: Aide de GNOME, Économie d’énergie et accroissement de la longévité de la batterie | https://help.gnome.org/gnome-help/power-batterylife.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Durée de vie de la batterie inférieure à celle sous Windows/Mac OS | https://help.gnome.org/gnome-help/power-batterywindows.html.fr | français | cours | CC BY-SA
+ressource: SparkFun, Battery Technologies | https://learn.sparkfun.com/tutorials/battery-technologies | anglais | cours | CC BY-SA
+ressource: Wikipédia, Accumulateur lithium-ion | https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion | français | article | CC BY-SA
+ressource: Wikipedia, Lithium-ion battery | https://en.wikipedia.org/wiki/Lithium-ion_battery | anglais | article | CC BY-SA
+ressource: Wikipedia, Battery recycling | https://en.wikipedia.org/wiki/Battery_recycling | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Trouver et partager des modèles
+genre: liens
+
+ressource: Choose a License, Non-Software Licenses | https://choosealicense.com/non-software/ | anglais | cours | CC BY
+ressource: Wikipédia, Thingiverse | https://fr.wikipedia.org/wiki/Thingiverse | français | article | CC BY-SA
+ressource: Wikipédia, Matériel libre | https://fr.wikipedia.org/wiki/Mat%C3%A9riel_libre | français | article | CC BY-SA
+ressource: Wikipédia, Fab lab | https://fr.wikipedia.org/wiki/Fab_lab | français | article | CC BY-SA
+ressource: Wikipédia, Licences Creative Commons | https://fr.wikipedia.org/wiki/Licences_Creative_Commons | français | article | CC BY-SA
+ressource: Wikipedia, Thingiverse | https://en.wikipedia.org/wiki/Thingiverse | anglais | article | CC BY-SA
+ressource: Wikipedia, Open-source hardware | https://en.wikipedia.org/wiki/Open-source_hardware | anglais | article | CC BY-SA
+ressource: Wikipedia, Fab lab | https://en.wikipedia.org/wiki/Fab_lab | anglais | article | CC BY-SA

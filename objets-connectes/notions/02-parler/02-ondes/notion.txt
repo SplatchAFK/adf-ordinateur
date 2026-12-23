@@ -1,0 +1,12 @@
+titre: Quelle onde pour quel objet
+genre: liens
+
+ressource: SparkFun, Bluetooth Basics | https://learn.sparkfun.com/tutorials/bluetooth-basics | anglais | cours | CC BY-SA
+ressource: Wikipédia, Bluetooth à basse consommation | https://fr.wikipedia.org/wiki/Bluetooth_%C3%A0_basse_consommation | français | article | CC BY-SA
+ressource: Wikipédia, ZigBee | https://fr.wikipedia.org/wiki/ZigBee | français | article | CC BY-SA
+ressource: Wikipédia, LoRaWAN | https://fr.wikipedia.org/wiki/LoRaWAN | français | article | CC BY-SA
+ressource: Wikipedia, Zigbee | https://en.wikipedia.org/wiki/Zigbee | anglais | article | CC BY-SA
+ressource: Wikipedia, LoRa | https://en.wikipedia.org/wiki/LoRa | anglais | article | CC BY-SA
+ressource: Wikipedia, Bluetooth Low Energy | https://en.wikipedia.org/wiki/Bluetooth_Low_Energy | anglais | article | CC BY-SA
+ressource: Wikipedia, Matter (standard) | https://en.wikipedia.org/wiki/Matter_(standard) | anglais | article | CC BY-SA
+ressource: Wikipedia, Z-Wave | https://en.wikipedia.org/wiki/Z-Wave | anglais | article | CC BY-SA

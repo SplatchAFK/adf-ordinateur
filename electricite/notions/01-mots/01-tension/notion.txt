@@ -1,0 +1,10 @@
+titre: Tension, courant, résistance
+genre: liens
+
+ressource: Wikilivres, Électricité | https://fr.wikibooks.org/wiki/%C3%89lectricit%C3%A9 | français | cours | CC BY-SA
+ressource: SparkFun, Voltage, Current, Resistance, and Ohm's Law | https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law | anglais | cours | CC BY-SA
+ressource: Wikipédia, Tension électrique | https://fr.wikipedia.org/wiki/Tension_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipédia, Courant électrique | https://fr.wikipedia.org/wiki/Courant_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipédia, Résistance (électricité) | https://fr.wikipedia.org/wiki/R%C3%A9sistance_(%C3%A9lectricit%C3%A9) | français | article | CC BY-SA
+ressource: Wikipedia, Voltage | https://en.wikipedia.org/wiki/Voltage | anglais | article | CC BY-SA
+ressource: Wikipedia, Electric current | https://en.wikipedia.org/wiki/Electric_current | anglais | article | CC BY-SA

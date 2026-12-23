@@ -1,0 +1,10 @@
+titre: Préparer la carte mémoire
+genre: liens
+
+ressource: Cahier de l'administrateur Debian, Raspbian | https://debian-handbook.info/browse/fr-FR/stable/sect.raspbian.html | français | cours | CC BY-SA
+ressource: tldr, dd | https://github.com/tldr-pages/tldr/blob/main/pages/common/dd.md | anglais | exemples | CC BY
+ressource: Wikipédia, Raspberry Pi OS | https://fr.wikipedia.org/wiki/Raspberry_Pi_OS | français | article | CC BY-SA
+ressource: Wikipedia, Raspberry Pi OS | https://en.wikipedia.org/wiki/Raspberry_Pi_OS | anglais | article | CC BY-SA
+ressource: Wikipedia, SD card | https://en.wikipedia.org/wiki/SD_card | anglais | article | CC BY-SA
+ressource: Documentation du Raspberry Pi, Install.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/getting-started/install.adoc | anglais | référence | CC BY-SA
+ressource: Documentation du Raspberry Pi, Raspi config.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/configuration/raspi-config.adoc | anglais | référence | CC BY-SA

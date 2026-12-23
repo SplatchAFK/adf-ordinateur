@@ -1,0 +1,9 @@
+titre: Un ordinateur devenu lent
+genre: liens
+
+ressource: Aide de GNOME, Vérification de l’espace disque libre | https://help.gnome.org/gnome-help/disk-capacity.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, La performance d'un ordinateur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_performance_d'un_ordinateur | français | cours | CC BY-SA
+ressource: School of SRE, Troubleshooting | https://linkedin.github.io/school-of-sre/level102/system_troubleshooting_and_performance/troubleshooting/ | anglais | cours | CC BY
+ressource: Wikipedia, Software bloat | https://en.wikipedia.org/wiki/Software_bloat | anglais | article | CC BY-SA
+ressource: Wikipedia, Memory paging | https://en.wikipedia.org/wiki/Memory_paging | anglais | article | CC BY-SA
+ressource: ArchWiki, Improving performance | https://wiki.archlinux.org/title/Improving_performance | anglais | référence | GNU FDL

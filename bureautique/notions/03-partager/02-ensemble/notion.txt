@@ -1,0 +1,9 @@
+titre: Écrire à plusieurs
+genre: liens
+
+ressource: Privacy Guides, Suites bureautiques | https://www.privacyguides.org/fr/office-suites/ | français | cours | CC BY-SA
+ressource: Emancip'Asso, sortir des géants du numérique | https://www.emancipasso.org/ | français | article | CC BY
+ressource: Wikipédia, Etherpad | https://fr.wikipedia.org/wiki/Etherpad | français | article | CC BY-SA
+ressource: Wikipédia, Nextcloud | https://fr.wikipedia.org/wiki/Nextcloud | français | article | CC BY-SA
+ressource: Wikipedia, Collaborative real-time editor | https://en.wikipedia.org/wiki/Collaborative_real-time_editor | anglais | article | CC BY-SA
+ressource: Wikipedia, Etherpad | https://en.wikipedia.org/wiki/Etherpad | anglais | article | CC BY-SA

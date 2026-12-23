@@ -1,0 +1,10 @@
+titre: Garder un bit
+genre: liens
+
+ressource: Wikilivres, Les bascules : des mémoires de 1 bit | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_bascules_:_des_m%C3%A9moires_de_1_bit | français | cours | CC BY-SA
+ressource: Wikilivres, Les mémoires et les circuits séquentiels | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_m%C3%A9moires_et_les_circuits_s%C3%A9quentiels | français | cours | CC BY-SA
+ressource: Wikipédia, Bascule (circuit logique) | https://fr.wikipedia.org/wiki/Bascule_(circuit_logique) | français | article | CC BY-SA
+ressource: Wikipédia, Logique séquentielle | https://fr.wikipedia.org/wiki/Logique_s%C3%A9quentielle | français | article | CC BY-SA
+ressource: Wikipedia, Flip-flop (electronics) | https://en.wikipedia.org/wiki/Flip-flop_(electronics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Sequential logic | https://en.wikipedia.org/wiki/Sequential_logic | anglais | article | CC BY-SA
+ressource: Wikipedia, Clock signal | https://en.wikipedia.org/wiki/Clock_signal | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Choisir et aiguiller
+genre: liens
+
+ressource: Wikilivres, Les circuits de sélection | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_de_s%C3%A9lection | français | cours | CC BY-SA
+ressource: Wikilivres, Les circuits combinatoires | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_combinatoires | français | cours | CC BY-SA
+ressource: Wikipédia, Multiplexeur | https://fr.wikipedia.org/wiki/Multiplexeur | français | article | CC BY-SA
+ressource: Wikipédia, Logique combinatoire | https://fr.wikipedia.org/wiki/Logique_combinatoire | français | article | CC BY-SA
+ressource: Wikipedia, Multiplexer | https://en.wikipedia.org/wiki/Multiplexer | anglais | article | CC BY-SA
+ressource: Wikipedia, Binary decoder | https://en.wikipedia.org/wiki/Binary_decoder | anglais | article | CC BY-SA
+ressource: Wikipedia, Combinational logic | https://en.wikipedia.org/wiki/Combinational_logic | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Sentir et agir
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Sensors and actuators | https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/3-sensors-and-actuators/README.md | anglais | cours | MIT
+ressource: Microsoft, IoT for Beginners, Detect soil moisture | https://github.com/microsoft/IoT-For-Beginners/blob/main/2-farm/lessons/2-detect-soil-moisture/README.md | anglais | cours | MIT
+ressource: Documentation d'Arduino, Analog input | https://docs.arduino.cc/learn/microcontrollers/analog-input/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Capteur | https://fr.wikipedia.org/wiki/Capteur | français | article | CC BY-SA
+ressource: Wikipédia, Actionneur | https://fr.wikipedia.org/wiki/Actionneur | français | article | CC BY-SA
+ressource: Wikipedia, Actuator | https://en.wikipedia.org/wiki/Actuator | anglais | article | CC BY-SA
+ressource: Wikipedia, Sensor | https://en.wikipedia.org/wiki/Sensor | anglais | article | CC BY-SA

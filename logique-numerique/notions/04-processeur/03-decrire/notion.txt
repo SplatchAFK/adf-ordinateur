@@ -1,0 +1,11 @@
+titre: Le décrire avec du code
+genre: liens
+
+ressource: Wikibooks, VHDL for FPGA Design | https://en.wikibooks.org/wiki/VHDL_for_FPGA_Design | anglais | cours | CC BY-SA
+ressource: Wikibooks, Programmable Logic | https://en.wikibooks.org/wiki/Programmable_Logic | anglais | cours | CC BY-SA
+ressource: Wikipédia, VHDL | https://fr.wikipedia.org/wiki/VHDL | français | article | CC BY-SA
+ressource: Wikipédia, Verilog | https://fr.wikipedia.org/wiki/Verilog | français | article | CC BY-SA
+ressource: Wikipédia, Circuit logique programmable | https://fr.wikipedia.org/wiki/Circuit_logique_programmable | français | article | CC BY-SA
+ressource: Wikipedia, Verilog | https://en.wikipedia.org/wiki/Verilog | anglais | article | CC BY-SA
+ressource: Wikipedia, Field-programmable gate array | https://en.wikipedia.org/wiki/Field-programmable_gate_array | anglais | article | CC BY-SA
+ressource: Wikipedia, Hardware description language | https://en.wikipedia.org/wiki/Hardware_description_language | anglais | article | CC BY-SA

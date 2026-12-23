@@ -1,0 +1,9 @@
+titre: Préparer l'impression
+genre: liens
+
+ressource: Wikibooks, 3D Printing | https://en.wikibooks.org/wiki/3D_Printing | anglais | cours | CC BY-SA
+ressource: Wikipedia, Slicer (3D printing) | https://en.wikipedia.org/wiki/Slicer_(3D_printing) | anglais | article | CC BY-SA
+ressource: Wikipedia, STL (file format) | https://en.wikipedia.org/wiki/STL_(file_format) | anglais | article | CC BY-SA
+ressource: Wikipedia, G-code | https://en.wikipedia.org/wiki/G-code | anglais | article | CC BY-SA
+ressource: Wiki de RepRap, G-code | https://reprap.org/wiki/G-code | anglais | article | GNU FDL
+ressource: Wikipedia, PrusaSlicer | https://en.wikipedia.org/wiki/PrusaSlicer | anglais | article | CC BY-SA

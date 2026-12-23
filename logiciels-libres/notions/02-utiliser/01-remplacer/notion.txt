@@ -1,0 +1,11 @@
+titre: Remplacer un logiciel payant
+genre: liens
+
+ressource: Linux Goffinet, Applications Open Source | https://linux.goffinet.org/administration/introduction-a-linux/applications-open-source/ | français | cours | CC BY-SA
+ressource: Emancip'Asso, sortir des géants du numérique | https://www.emancipasso.org/ | français | article | CC BY
+ressource: Wikipédia, LibreOffice | https://fr.wikipedia.org/wiki/LibreOffice | français | article | CC BY-SA
+ressource: Wikipédia, GIMP | https://fr.wikipedia.org/wiki/GIMP | français | article | CC BY-SA
+ressource: Wikipédia, VLC media player | https://fr.wikipedia.org/wiki/VLC_media_player | français | article | CC BY-SA
+ressource: Wikipédia, Correspondance entre logiciels libres et logiciels propriétaires | https://fr.wikipedia.org/wiki/Correspondance_entre_logiciels_libres_et_logiciels_propri%C3%A9taires | français | article | CC BY-SA
+ressource: Wikipédia, Framasoft | https://fr.wikipedia.org/wiki/Framasoft | français | article | CC BY-SA
+ressource: Wikipedia, List of free and open-source software packages | https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages | anglais | article | CC BY-SA

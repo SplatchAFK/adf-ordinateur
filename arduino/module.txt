@@ -1,0 +1,9 @@
+id: arduino
+genre: cursus
+nom: Arduino
+description: Allumer une lampe, lire un capteur, bouger un moteur.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Débuter
+groupe: capteurs | Capteurs et moteurs
+groupe: mieux | Mieux programmer

@@ -1,0 +1,10 @@
+titre: Lire l'adresse et le cadenas
+genre: liens
+
+ressource: MDN, Qu'est-ce qu'une URL ? | https://developer.mozilla.org/fr/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL | français | cours | CC BY-SA
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Uniform Resource Locator | https://fr.wikipedia.org/wiki/Uniform_Resource_Locator | français | article | CC BY-SA
+ressource: Wikipédia, Hypertext Transfer Protocol Secure | https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol_Secure | français | article | CC BY-SA
+ressource: Wikipedia, HTTPS | https://en.wikipedia.org/wiki/HTTPS | anglais | article | CC BY-SA
+ressource: Wikipedia, Address bar | https://en.wikipedia.org/wiki/Address_bar | anglais | article | CC BY-SA
+ressource: Wikipedia, Public key certificate | https://en.wikipedia.org/wiki/Public_key_certificate | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Essayer sans souder
+genre: liens
+
+ressource: SparkFun, How to Use a Breadboard | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard | anglais | cours | CC BY-SA
+ressource: SparkFun, Working with Wire | https://learn.sparkfun.com/tutorials/working-with-wire | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Blink | https://docs.arduino.cc/built-in-examples/basics/Blink/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Platine d'expérimentation | https://fr.wikipedia.org/wiki/Platine_d'exp%C3%A9rimentation | français | article | CC BY-SA
+ressource: Wikipedia, Breadboard | https://en.wikipedia.org/wiki/Breadboard | anglais | article | CC BY-SA
+ressource: Wikipedia, Jump wire | https://en.wikipedia.org/wiki/Jump_wire | anglais | article | CC BY-SA
+ressource: Wikipedia, Perfboard | https://en.wikipedia.org/wiki/Perfboard | anglais | article | CC BY-SA

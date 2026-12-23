@@ -1,0 +1,11 @@
+titre: Le garder au frais
+genre: liens
+
+ressource: Wikibooks, Silencing | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Silencing | anglais | cours | CC BY-SA
+ressource: Wikibooks, Overclocking | https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC/Overclocking | anglais | cours | CC BY-SA
+ressource: Wikipédia, Refroidissement à air | https://fr.wikipedia.org/wiki/Refroidissement_%C3%A0_air | français | article | CC BY-SA
+ressource: Wikipédia, Enveloppe thermique | https://fr.wikipedia.org/wiki/Enveloppe_thermique | français | article | CC BY-SA
+ressource: Wikipedia, Computer cooling | https://en.wikipedia.org/wiki/Computer_cooling | anglais | article | CC BY-SA
+ressource: Wikipedia, Thermal design power | https://en.wikipedia.org/wiki/Thermal_design_power | anglais | article | CC BY-SA
+ressource: Wikipedia, Heat sink | https://en.wikipedia.org/wiki/Heat_sink | anglais | article | CC BY-SA
+ressource: ArchWiki, Lm_sensors | https://wiki.archlinux.org/title/Lm_sensors | anglais | référence | GNU FDL

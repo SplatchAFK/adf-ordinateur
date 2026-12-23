@@ -1,0 +1,11 @@
+titre: Quel plastique
+genre: liens
+
+ressource: Wikibooks, 3D Printing | https://en.wikibooks.org/wiki/3D_Printing | anglais | cours | CC BY-SA
+ressource: Wikipédia, Acide polylactique | https://fr.wikipedia.org/wiki/Acide_polylactique | français | article | CC BY-SA
+ressource: Wikipédia, Acrylonitrile butadiène styrène | https://fr.wikipedia.org/wiki/Acrylonitrile_butadi%C3%A8ne_styr%C3%A8ne | français | article | CC BY-SA
+ressource: Wikipedia, Polylactic acid | https://en.wikipedia.org/wiki/Polylactic_acid | anglais | article | CC BY-SA
+ressource: Wikipedia, 3D printing filament | https://en.wikipedia.org/wiki/3D_printing_filament | anglais | article | CC BY-SA
+ressource: Wikipedia, Polyethylene terephthalate | https://en.wikipedia.org/wiki/Polyethylene_terephthalate | anglais | article | CC BY-SA
+ressource: Wiki de RepRap, PLA | https://reprap.org/wiki/PLA | anglais | article | GNU FDL
+ressource: Wikipedia, Thermoplastic polyurethane | https://en.wikipedia.org/wiki/Thermoplastic_polyurethane | anglais | article | CC BY-SA

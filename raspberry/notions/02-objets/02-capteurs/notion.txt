@@ -1,0 +1,9 @@
+titre: Lire un capteur en Python
+genre: liens
+
+ressource: SparkFun, Python Programming Tutorial: Getting Started with the Raspberry Pi | https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi | anglais | cours | CC BY-SA
+ressource: SparkFun, Raspberry Pi SPI and I2C Tutorial | https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial | anglais | cours | CC BY-SA
+ressource: SparkFun, I2C | https://learn.sparkfun.com/tutorials/i2c | anglais | cours | CC BY-SA
+ressource: Wikipédia, I2C | https://fr.wikipedia.org/wiki/I2C | français | article | CC BY-SA
+ressource: Wikipedia, I2C | https://en.wikipedia.org/wiki/I2C | anglais | article | CC BY-SA
+ressource: Wikipedia, 1-Wire | https://en.wikipedia.org/wiki/1-Wire | anglais | article | CC BY-SA

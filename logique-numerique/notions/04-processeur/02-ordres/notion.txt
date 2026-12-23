@@ -1,0 +1,9 @@
+titre: Lire un ordre et l'exécuter
+genre: liens
+
+ressource: Wikilivres, L'unité de contrôle | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'unit%C3%A9_de_contr%C3%B4le | français | cours | CC BY-SA
+ressource: Wikilivres, L'unité de chargement et le program counter | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'unit%C3%A9_de_chargement_et_le_program_counter | français | cours | CC BY-SA
+ressource: Wikipédia, Unité de contrôle | https://fr.wikipedia.org/wiki/Unit%C3%A9_de_contr%C3%B4le | français | article | CC BY-SA
+ressource: Wikipédia, Architecture de von Neumann | https://fr.wikipedia.org/wiki/Architecture_de_von_Neumann | français | article | CC BY-SA
+ressource: Wikipedia, Instruction cycle | https://en.wikipedia.org/wiki/Instruction_cycle | anglais | article | CC BY-SA
+ressource: Wikipedia, Finite-state machine | https://en.wikipedia.org/wiki/Finite-state_machine | anglais | article | CC BY-SA

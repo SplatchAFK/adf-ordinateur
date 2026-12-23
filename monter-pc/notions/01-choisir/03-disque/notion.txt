@@ -1,0 +1,10 @@
+titre: Mémoire et stockage
+genre: liens
+
+ressource: Wikilivres, La hiérarchie mémoire | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_hi%C3%A9rarchie_m%C3%A9moire | français | cours | CC BY-SA
+ressource: Wikilivres, Les solid-state drives | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_solid-state_drives | français | cours | CC BY-SA
+ressource: Wikilivres, Les disques durs | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_disques_durs | français | cours | CC BY-SA
+ressource: Wikipédia, SSD | https://fr.wikipedia.org/wiki/SSD | français | article | CC BY-SA
+ressource: Wikipédia, NVM Express | https://fr.wikipedia.org/wiki/NVM_Express | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire vive | https://fr.wikipedia.org/wiki/M%C3%A9moire_vive | français | article | CC BY-SA
+ressource: Wikipedia, Solid-state drive | https://en.wikipedia.org/wiki/Solid-state_drive | anglais | article | CC BY-SA

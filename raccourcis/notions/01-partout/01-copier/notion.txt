@@ -1,0 +1,10 @@
+titre: Copier, coller, annuler
+genre: liens
+
+ressource: Aide de GNOME, Les raccourcis clavier utiles | https://help.gnome.org/gnome-help/shell-keyboard-shortcuts.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Copier-coller | https://fr.wikipedia.org/wiki/Copier-coller | français | article | CC BY-SA
+ressource: Wikipédia, Raccourci clavier | https://fr.wikipedia.org/wiki/Raccourci_clavier | français | article | CC BY-SA
+ressource: Wikipedia, Cut, copy, and paste | https://en.wikipedia.org/wiki/Cut,_copy,_and_paste | anglais | article | CC BY-SA
+ressource: Wikipedia, Undo | https://en.wikipedia.org/wiki/Undo | anglais | article | CC BY-SA
+ressource: Wikipedia, Table of keyboard shortcuts | https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts | anglais | article | CC BY-SA
+ressource: Wikipedia, Clipboard (computing) | https://en.wikipedia.org/wiki/Clipboard_(computing) | anglais | article | CC BY-SA

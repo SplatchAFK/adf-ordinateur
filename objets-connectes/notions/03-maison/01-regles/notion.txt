@@ -1,0 +1,11 @@
+titre: Si ceci, alors cela
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Automated plant watering | https://github.com/microsoft/IoT-For-Beginners/blob/main/2-farm/lessons/3-automated-plant-watering/README.md | anglais | cours | MIT
+ressource: Wikipédia, Domotique | https://fr.wikipedia.org/wiki/Domotique | français | article | CC BY-SA
+ressource: Wikipédia, Node-RED | https://fr.wikipedia.org/wiki/Node-RED | français | article | CC BY-SA
+ressource: Wikipédia, Rétroaction | https://fr.wikipedia.org/wiki/R%C3%A9troaction | français | article | CC BY-SA
+ressource: Wikipedia, Home automation | https://en.wikipedia.org/wiki/Home_automation | anglais | article | CC BY-SA
+ressource: Wikipedia, Node-RED | https://en.wikipedia.org/wiki/Node-RED | anglais | article | CC BY-SA
+ressource: Wikipedia, Hysteresis | https://en.wikipedia.org/wiki/Hysteresis | anglais | article | CC BY-SA
+ressource: Wikipedia, Control loop | https://en.wikipedia.org/wiki/Control_loop | anglais | article | CC BY-SA

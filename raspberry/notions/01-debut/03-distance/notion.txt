@@ -1,0 +1,10 @@
+titre: Le piloter sans écran
+genre: liens
+
+ressource: Linux Goffinet, Partie 12. Secure Shell | https://linux.goffinet.org/administration/secure-shell/introduction/ | français | cours | CC BY-SA
+ressource: tldr, ssh | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/ssh.md | français | exemples | CC BY
+ressource: Wikipédia, Secure Shell | https://fr.wikipedia.org/wiki/Secure_Shell | français | article | CC BY-SA
+ressource: Wikipedia, Headless computer | https://en.wikipedia.org/wiki/Headless_computer | anglais | article | CC BY-SA
+ressource: Wikipedia, VNC | https://en.wikipedia.org/wiki/VNC | anglais | article | CC BY-SA
+ressource: Documentation du Raspberry Pi, Ssh.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/remote-access/ssh.adoc | anglais | référence | CC BY-SA
+ressource: Documentation du Raspberry Pi, Introduction.adoc | https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/remote-access/introduction.adoc | anglais | référence | CC BY-SA

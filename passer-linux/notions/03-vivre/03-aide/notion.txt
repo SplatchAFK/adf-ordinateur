@@ -1,0 +1,11 @@
+titre: Quand ça bloque
+genre: liens
+
+ressource: Linux Goffinet, Aide sous Linux | https://linux.goffinet.org/administration/le-shell/aide-sous-linux/ | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Résolution de problèmes et sources d'informations | https://debian-handbook.info/browse/fr-FR/stable/solving-problems.html | français | cours | CC BY-SA
+ressource: Aide de GNOME, Problèmes d’écran | https://help.gnome.org/gnome-help/hardware-problems-graphics.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Aide supplémentaire | https://help.gnome.org/gnome-help/more-help.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Groupe d'utilisateurs de logiciels libres | https://fr.wikipedia.org/wiki/Groupe_d'utilisateurs_de_logiciels_libres | français | article | CC BY-SA
+ressource: Wikipedia, Linux user group | https://en.wikipedia.org/wiki/Linux_user_group | anglais | article | CC BY-SA
+ressource: Wikipedia, Man page | https://en.wikipedia.org/wiki/Man_page | anglais | article | CC BY-SA
+ressource: ArchWiki, General troubleshooting | https://wiki.archlinux.org/title/General_troubleshooting | anglais | référence | GNU FDL

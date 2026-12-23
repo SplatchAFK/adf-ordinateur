@@ -1,0 +1,10 @@
+titre: Mesurer sans rien brûler
+genre: liens
+
+ressource: SparkFun, How to Use a Multimeter | https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter | anglais | cours | CC BY-SA
+ressource: Documentation d'Arduino, Multimeter basics | https://docs.arduino.cc/learn/electronics/multimeter-basics/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Multimètre | https://fr.wikipedia.org/wiki/Multim%C3%A8tre | français | article | CC BY-SA
+ressource: Wikipédia, Oscilloscope | https://fr.wikipedia.org/wiki/Oscilloscope | français | article | CC BY-SA
+ressource: Wikipedia, Multimeter | https://en.wikipedia.org/wiki/Multimeter | anglais | article | CC BY-SA
+ressource: Wikipedia, Oscilloscope | https://en.wikipedia.org/wiki/Oscilloscope | anglais | article | CC BY-SA
+ressource: Wikipedia, Test probe | https://en.wikipedia.org/wiki/Test_probe | anglais | article | CC BY-SA

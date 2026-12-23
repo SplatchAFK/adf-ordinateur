@@ -1,0 +1,11 @@
+titre: Résistances et condensateurs
+genre: liens
+
+ressource: SparkFun, Resistors | https://learn.sparkfun.com/tutorials/resistors | anglais | cours | CC BY-SA
+ressource: SparkFun, Capacitors | https://learn.sparkfun.com/tutorials/capacitors | anglais | cours | CC BY-SA
+ressource: Wikipédia, Résistance (composant) | https://fr.wikipedia.org/wiki/R%C3%A9sistance_(composant) | français | article | CC BY-SA
+ressource: Wikipédia, Condensateur | https://fr.wikipedia.org/wiki/Condensateur | français | article | CC BY-SA
+ressource: Wikipédia, Code de couleurs des composants | https://fr.wikipedia.org/wiki/Code_de_couleurs_des_composants | français | article | CC BY-SA
+ressource: Wikipedia, Resistor | https://en.wikipedia.org/wiki/Resistor | anglais | article | CC BY-SA
+ressource: Wikipedia, Capacitor | https://en.wikipedia.org/wiki/Capacitor | anglais | article | CC BY-SA
+ressource: Wikipedia, Electronic color code | https://en.wikipedia.org/wiki/Electronic_color_code | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: La loi d'Ohm
+genre: liens
+
+ressource: SparkFun, Voltage, Current, Resistance, and Ohm's Law | https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law | anglais | cours | CC BY-SA
+ressource: SparkFun, Electric Power | https://learn.sparkfun.com/tutorials/electric-power | anglais | cours | CC BY-SA
+ressource: Wikibooks, Voltage, Current, and Power | https://en.wikibooks.org/wiki/Electronics/Voltage,_Current,_and_Power | anglais | cours | CC BY-SA
+ressource: Wikipédia, Loi d'Ohm | https://fr.wikipedia.org/wiki/Loi_d'Ohm | français | article | CC BY-SA
+ressource: Wikipédia, Puissance électrique | https://fr.wikipedia.org/wiki/Puissance_%C3%A9lectrique | français | article | CC BY-SA
+ressource: Wikipedia, Ohm's law | https://en.wikipedia.org/wiki/Ohm's_law | anglais | article | CC BY-SA

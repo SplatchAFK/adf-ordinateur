@@ -1,0 +1,9 @@
+titre: Une caméra
+genre: liens
+
+ressource: Microsoft, IoT for Beginners, Check fruit from device | https://github.com/microsoft/IoT-For-Beginners/blob/main/4-manufacturing/lessons/2-check-fruit-from-device/README.md | anglais | cours | MIT
+ressource: Documentation d'OpenCV, Goal | https://docs.opencv.org/4.x/dd/d43/tutorial_py_video_display.html | anglais | exemples | Apache 2.0
+ressource: Wikipédia, OpenCV | https://fr.wikipedia.org/wiki/OpenCV | français | article | CC BY-SA
+ressource: Wikipedia, OpenCV | https://en.wikipedia.org/wiki/OpenCV | anglais | article | CC BY-SA
+ressource: Wikipedia, Time-lapse photography | https://en.wikipedia.org/wiki/Time-lapse_photography | anglais | article | CC BY-SA
+ressource: Wikipedia, Image sensor | https://en.wikipedia.org/wiki/Image_sensor | anglais | article | CC BY-SA

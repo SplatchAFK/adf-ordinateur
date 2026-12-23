@@ -1,0 +1,10 @@
+id: assembleur
+genre: cursus
+nom: L'assembleur
+description: Parler au processeur dans sa langue.
+version: 0.1.0
+base: 0.1.0
+groupe: lire | Lire
+groupe: calculer | Calculer et choisir
+groupe: systeme | Avec le système
+groupe: plus | Aller plus loin

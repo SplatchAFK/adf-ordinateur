@@ -1,0 +1,11 @@
+titre: Le droit de réparer
+genre: liens
+
+ressource: EFF, Defend Your Right to Repair! | https://www.eff.org/issues/right-to-repair | anglais | cours | CC BY
+ressource: Wikipédia, Droit à la réparation | https://fr.wikipedia.org/wiki/Droit_%C3%A0_la_r%C3%A9paration | français | article | CC BY-SA
+ressource: Wikipédia, Obsolescence programmée | https://fr.wikipedia.org/wiki/Obsolescence_programm%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Indice de réparabilité | https://fr.wikipedia.org/wiki/Indice_de_r%C3%A9parabilit%C3%A9 | français | article | CC BY-SA
+ressource: Emancip'Asso, sortir des géants du numérique | https://www.emancipasso.org/ | français | article | CC BY
+ressource: Wikipedia, Right to repair | https://en.wikipedia.org/wiki/Right_to_repair | anglais | article | CC BY-SA
+ressource: Wikipedia, Planned obsolescence | https://en.wikipedia.org/wiki/Planned_obsolescence | anglais | article | CC BY-SA
+ressource: Wikipedia, Repairability | https://en.wikipedia.org/wiki/Repairability | anglais | article | CC BY-SA
