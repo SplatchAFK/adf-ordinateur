@@ -7,4 +7,4 @@ ressource: Wikipédia, Table de Karnaugh | https://fr.wikipedia.org/wiki/Table_d
 ressource: Wikipédia, Méthode de Quine-Mc Cluskey | https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Quine-Mc_Cluskey | français | article | CC BY-SA
 ressource: Wikipedia, Karnaugh map | https://en.wikipedia.org/wiki/Karnaugh_map | anglais | article | CC BY-SA
 ressource: Wikipedia, Logic optimization | https://en.wikipedia.org/wiki/Logic_optimization | anglais | article | CC BY-SA
-ressource: Wikipedia, Quine–McCluskey algorithm | https://en.wikipedia.org/wiki/Quine%E2%80%93McCluskey_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Quine-McCluskey algorithm | https://en.wikipedia.org/wiki/Quine-McCluskey_algorithm | anglais | article | CC BY-SA
