@@ -1,0 +1,11 @@
+titre: Nettoyer, refroidir, réparer
+genre: liens
+
+ressource: Wikilivres, Maintenance | https://fr.wikibooks.org/wiki/Monter_un_PC/Maintenance | français | cours | CC BY-SA
+ressource: Wikilivres, Dépannage | https://fr.wikibooks.org/wiki/Monter_un_PC/D%C3%A9pannage | français | cours | CC BY-SA
+ressource: Wikilivres, Recyclage | https://fr.wikibooks.org/wiki/Monter_un_PC/Recyclage | français | cours | CC BY-SA
+ressource: Wikilivres, Assemblage | https://fr.wikibooks.org/wiki/Monter_un_PC/Assemblage | français | exercice | CC BY-SA
+ressource: Wikipédia, Bloc d'alimentation | https://fr.wikipedia.org/wiki/Bloc_d'alimentation | français | article | CC BY-SA
+ressource: Wikipédia, Droit à la réparation | https://fr.wikipedia.org/wiki/Droit_%C3%A0_la_r%C3%A9paration | français | article | CC BY-SA
+ressource: Wikipédia, Déchets d'équipements électriques et électroniques | https://fr.wikipedia.org/wiki/D%C3%A9chets_d'%C3%A9quipements_%C3%A9lectriques_et_%C3%A9lectroniques | français | article | CC BY-SA
+ressource: Wikipedia, Computer cooling | https://en.wikipedia.org/wiki/Computer_cooling | anglais | article | CC BY-SA

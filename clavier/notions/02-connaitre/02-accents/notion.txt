@@ -1,0 +1,11 @@
+titre: Les accents et les signes difficiles
+genre: liens
+
+ressource: Aide de GNOME, Saisie de caractères spéciaux | https://help.gnome.org/gnome-help/tips-specialchars.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Alt Gr | https://fr.wikipedia.org/wiki/Alt_Gr | français | article | CC BY-SA
+ressource: Wikipédia, Touche morte | https://fr.wikipedia.org/wiki/Touche_morte | français | article | CC BY-SA
+ressource: Wikipédia, Touche de composition | https://fr.wikipedia.org/wiki/Touche_de_composition | français | article | CC BY-SA
+ressource: Wikipédia, Unicode | https://fr.wikipedia.org/wiki/Unicode | français | article | CC BY-SA
+ressource: Wikipédia, AZERTY | https://fr.wikipedia.org/wiki/AZERTY | français | article | CC BY-SA
+ressource: Wikipédia, Aide:Caractères spéciaux | https://fr.wikipedia.org/wiki/Aide:Caract%C3%A8res_sp%C3%A9ciaux | français | article | CC BY-SA
+ressource: ArchWiki, Xorg/Keyboard configuration | https://wiki.archlinux.org/title/Xorg/Keyboard_configuration | anglais | référence | GNU FDL

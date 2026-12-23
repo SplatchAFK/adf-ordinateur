@@ -1,0 +1,11 @@
+titre: Les traces que tu laisses
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Pourquoi les métadonnées de communication sont importantes | https://ssd.eff.org/fr/module/voici-pourquoi-les-m%C3%A9tadonn%C3%A9es-sont-importantes | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Qu’est-ce que la prise d’empreintes digitales ? | https://ssd.eff.org/fr/module/qu-est-ce-que-la-prise-d-empreintes-digitales | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : gérer votre empreinte numérique | https://ssd.eff.org/fr/module/guide-pratique-gerer-votre-empreinte-numerique | français | cours | CC BY
+ressource: Wikipédia, Trace numérique | https://fr.wikipedia.org/wiki/Trace_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Métadonnée | https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Empreinte digitale d'appareil | https://fr.wikipedia.org/wiki/Empreinte_digitale_d'appareil | français | article | CC BY-SA
+ressource: Wikipédia, Cookie (informatique) | https://fr.wikipedia.org/wiki/Cookie_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Web tracking | https://en.wikipedia.org/wiki/Web_tracking | anglais | article | CC BY-SA

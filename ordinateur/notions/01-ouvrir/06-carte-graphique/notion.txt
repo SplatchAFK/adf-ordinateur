@@ -1,0 +1,10 @@
+titre: La carte graphique
+genre: liens
+
+ressource: Wikilivres, Les cartes graphiques | https://fr.wikibooks.org/wiki/Les_cartes_graphiques | français | cours | CC BY-SA
+ressource: Wikilivres, L'évolution vers la programmabilité : les GPUs | https://fr.wikibooks.org/wiki/Les_cartes_graphiques/L'%C3%A9volution_vers_la_programmabilit%C3%A9_:_les_GPUs | français | cours | CC BY-SA
+ressource: Wikilivres, Les architectures à parallélisme de données | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_architectures_%C3%A0_parall%C3%A9lisme_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Wikipédia, Carte graphique | https://fr.wikipedia.org/wiki/Carte_graphique | français | article | CC BY-SA
+ressource: Wikipédia, Processeur graphique | https://fr.wikipedia.org/wiki/Processeur_graphique | français | article | CC BY-SA
+ressource: Wikipédia, General-purpose processing on graphics processing units | https://fr.wikipedia.org/wiki/General-purpose_processing_on_graphics_processing_units | français | article | CC BY-SA
+ressource: Wikipedia, Graphics processing unit | https://en.wikipedia.org/wiki/Graphics_processing_unit | anglais | article | CC BY-SA

@@ -1,0 +1,13 @@
+titre: Ne pas se faire mal
+genre: liens
+
+ressource: Aide de GNOME, Activation des touches rémanentes | https://help.gnome.org/gnome-help/a11y-stickykeys.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Activation des touches lentes | https://help.gnome.org/gnome-help/a11y-slowkeys.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Utilisation d’un clavier visuel | https://help.gnome.org/gnome-help/keyboard-osk.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Trouble musculosquelettique | https://fr.wikipedia.org/wiki/Trouble_musculosquelettique | français | article | CC BY-SA
+ressource: Wikipédia, Syndrome du canal carpien | https://fr.wikipedia.org/wiki/Syndrome_du_canal_carpien | français | article | CC BY-SA
+ressource: Wikipédia, Ergonomie | https://fr.wikipedia.org/wiki/Ergonomie | français | article | CC BY-SA
+ressource: Wikipédia, Clavier d'ordinateur | https://fr.wikipedia.org/wiki/Clavier_d'ordinateur | français | article | CC BY-SA
+ressource: Wiki du bépo, Ergonomie du clavier | https://bepo.fr/wiki/Ergonomie | français | article | GNU FDL
+ressource: Wikipedia, Repetitive strain injury | https://en.wikipedia.org/wiki/Repetitive_strain_injury | anglais | article | CC BY-SA
+ressource: Wikipedia, Ergonomic keyboard | https://en.wikipedia.org/wiki/Ergonomic_keyboard | anglais | article | CC BY-SA

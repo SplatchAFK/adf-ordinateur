@@ -1,0 +1,10 @@
+id: vie-privee
+genre: cursus
+nom: Protéger sa vie privée
+description: Reprendre la main, un réglage après l'autre.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comprendre
+groupe: regler | Régler
+groupe: communiquer | Communiquer
+groupe: garder | Garder et effacer

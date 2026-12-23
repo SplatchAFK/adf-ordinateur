@@ -1,0 +1,11 @@
+titre: La mémoire vive
+genre: liens
+
+ressource: Wikilivres, Les différents types de mémoires | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_diff%C3%A9rents_types_de_m%C3%A9moires | français | cours | CC BY-SA
+ressource: Wikilivres, La hiérarchie mémoire | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_hi%C3%A9rarchie_m%C3%A9moire | français | cours | CC BY-SA
+ressource: Wikilivres, Les mémoires RAM dynamiques (DRAM) | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_m%C3%A9moires_RAM_dynamiques_(DRAM) | français | cours | CC BY-SA
+ressource: Wikilivres, Les mémoires cache | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_m%C3%A9moires_cache | français | cours | CC BY-SA
+ressource: Wikilivres, Assemblage/RAM | https://fr.wikibooks.org/wiki/Monter_un_PC/Assemblage/RAM | français | exercice | CC BY-SA
+ressource: pwn.college, Computer Memory | https://pwn.college/computing-101/memory | anglais | exercice | BSD
+ressource: Wikipédia, Mémoire vive | https://fr.wikipedia.org/wiki/M%C3%A9moire_vive | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire cache | https://fr.wikipedia.org/wiki/M%C3%A9moire_cache | français | article | CC BY-SA

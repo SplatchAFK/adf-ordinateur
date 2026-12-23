@@ -1,0 +1,12 @@
+titre: AZERTY, QWERTY, BÉPO
+genre: liens
+
+ressource: Aide de GNOME, Utilisation d’agencements de clavier alternatifs | https://help.gnome.org/gnome-help/keyboard-layouts.html.fr | français | cours | CC BY-SA
+ressource: Wikipédia, Clavier d'ordinateur | https://fr.wikipedia.org/wiki/Clavier_d'ordinateur | français | article | CC BY-SA
+ressource: Wikipédia, AZERTY | https://fr.wikipedia.org/wiki/AZERTY | français | article | CC BY-SA
+ressource: Wikipédia, QWERTY | https://fr.wikipedia.org/wiki/QWERTY | français | article | CC BY-SA
+ressource: Wikipédia, Bépo | https://fr.wikipedia.org/wiki/B%C3%A9po | français | article | CC BY-SA
+ressource: Wikipédia, Disposition Dvorak | https://fr.wikipedia.org/wiki/Disposition_Dvorak | français | article | CC BY-SA
+ressource: Wiki du bépo, La disposition bépo | https://bepo.fr/wiki/Accueil | français | article | GNU FDL
+ressource: Wikipedia, Keyboard layout | https://en.wikipedia.org/wiki/Keyboard_layout | anglais | article | CC BY-SA
+ressource: ArchWiki, Le clavier sous Linux | https://wiki.archlinux.org/title/Keyboard_input | anglais | référence | GNU FDL

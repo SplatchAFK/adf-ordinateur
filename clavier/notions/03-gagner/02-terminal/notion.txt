@@ -1,0 +1,11 @@
+titre: Taper vite dans un terminal
+genre: liens
+
+ressource: Wikilivres, La complétion | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/La_compl%C3%A9tion | français | cours | CC BY-SA
+ressource: Linux Goffinet, La ligne de commande | https://linux.goffinet.org/administration/le-shell/la-ligne-de-commande/ | français | cours | CC BY-SA
+ressource: Software Carpentry, Navigating Files and Directories | https://swcarpentry.github.io/shell-novice/02-filedir.html | anglais | cours | CC BY
+ressource: pwn.college, Comprehending Commands | https://pwn.college/linux-luminarium/commands | anglais | exercice | BSD
+ressource: Wikipédia, Auto-complétion | https://fr.wikipedia.org/wiki/Auto-compl%C3%A9tion | français | article | CC BY-SA
+ressource: Wikipedia, GNU Readline | https://en.wikipedia.org/wiki/GNU_Readline | anglais | article | CC BY-SA
+ressource: Wikipedia, Command-line completion | https://en.wikipedia.org/wiki/Command-line_completion | anglais | article | CC BY-SA
+ressource: ArchWiki, Readline | https://wiki.archlinux.org/title/Readline | anglais | référence | GNU FDL

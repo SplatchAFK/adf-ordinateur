@@ -1,0 +1,11 @@
+titre: Aller plus vite sans regarder
+genre: liens
+
+ressource: Wikilivres, Première leçon | https://fr.wikibooks.org/wiki/Dactylographie/Premi%C3%A8re_le%C3%A7on | français | cours | CC BY-SA
+ressource: Aide de GNOME, Gestion de la répétition des touches | https://help.gnome.org/gnome-help/keyboard-repeat-keys.html.fr | français | cours | CC BY-SA
+ressource: Klavaro, tuteur de dactylographie | https://klavaro.sourceforge.io/fr/index.html | français | exercice | GPL
+ressource: KTouch, entraînement au clavier | https://apps.kde.org/fr/ktouch/ | français | exercice | GPL
+ressource: Monkeytype, mesurer sa vitesse | https://github.com/monkeytypegame/monkeytype | anglais | exercice | GPL
+ressource: Tipp10, apprendre à taper à dix doigts | https://www.tipp10.com/fr/ | anglais | exercice | GPL
+ressource: Wikipedia, Words per minute | https://en.wikipedia.org/wiki/Words_per_minute | anglais | article | CC BY-SA
+ressource: Wikipedia, Typing | https://en.wikipedia.org/wiki/Typing | anglais | article | CC BY-SA

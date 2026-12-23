@@ -1,0 +1,9 @@
+id: ordinateur
+genre: cursus
+nom: Dans un ordinateur
+description: Chaque pièce, et à quoi elle sert.
+version: 0.1.0
+base: 0.1.0
+groupe: ouvrir | Ouvrir la machine
+groupe: comprendre | Comprendre
+groupe: choisir | Choisir et entretenir

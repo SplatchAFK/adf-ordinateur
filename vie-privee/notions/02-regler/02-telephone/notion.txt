@@ -1,0 +1,12 @@
+titre: Régler son téléphone
+genre: liens
+
+ressource: Security in a Box, Protéger votre appareil Android | https://securityinabox.org/fr/phones-and-computers/android | français | cours | CC BY-SA
+ressource: Security in a Box, Protégez votre appareil iOS | https://securityinabox.org/fr/phones-and-computers/ios | français | cours | CC BY-SA
+ressource: Privacy Guides, Sur Android | https://www.privacyguides.org/fr/os/android-overview/ | français | cours | CC BY-SA
+ressource: Privacy Guides, iOS | https://www.privacyguides.org/fr/os/ios-overview/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Obtenir des applications | https://www.privacyguides.org/fr/android/obtaining-apps/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : chiffrer votre iPhone | https://ssd.eff.org/fr/module/guide-pratique-chiffrer-votre-iphone | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, How to: Detect Bluetooth Trackers | https://ssd.eff.org/fr/module/how-to-detect-bluetooth-trackers | anglais | cours | CC BY
+ressource: Wikipédia, Géolocalisation | https://fr.wikipedia.org/wiki/G%C3%A9olocalisation | français | article | CC BY-SA
+ressource: Privacy Guides, Smartphones | https://www.privacyguides.org/fr/mobile-phones/ | français | outil | CC BY-SA

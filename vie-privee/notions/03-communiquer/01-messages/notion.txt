@@ -1,0 +1,10 @@
+titre: Des messages que personne d'autre ne lit
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Communiquer avec les autres | https://ssd.eff.org/fr/module/communiquer-avec-autrui | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique: utiliser Signal | https://ssd.eff.org/fr/module/guide-pratique-utiliser-signal | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Une présentation approfondie du chiffrement de bout en bout : comment les systèmes de chiffrement à clé publique fonctionnent-ils ? | https://ssd.eff.org/fr/module/une-pr%C3%A9sentation-approfondie-du-chiffrement-de-bout-en-bout-comment-les-syst%C3%A8mes-de | français | cours | CC BY
+ressource: Security in a Box, Utilisez les applications de messagerie de façon plus sécurisée | https://securityinabox.org/fr/communication/secure-chat | français | cours | CC BY-SA
+ressource: Wikipédia, Chiffrement de bout en bout | https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout | français | article | CC BY-SA
+ressource: Wikipédia, Signal (application) | https://fr.wikipedia.org/wiki/Signal_(application) | français | article | CC BY-SA
+ressource: Privacy Guides, Communication en temps réel | https://www.privacyguides.org/fr/real-time-communication/ | français | outil | CC BY-SA

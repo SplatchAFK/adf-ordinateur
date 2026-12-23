@@ -1,0 +1,10 @@
+titre: Ce qui se passe quand tu l'allumes
+genre: liens
+
+ressource: Wikilivres, Le démarrage de l'ordinateur | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_d%C3%A9marrage_de_l'ordinateur | français | cours | CC BY-SA
+ressource: Wikilivres, Le noyau d'un système d'exploitation | https://fr.wikibooks.org/wiki/Les_syst%C3%A8mes_d'exploitation/Le_noyau_d'un_syst%C3%A8me_d'exploitation | français | cours | CC BY-SA
+ressource: Linux Goffinet, Démarrage du système Linux | https://linux.goffinet.org/administration/processus-et-demarrage/demarrage-du-systeme-linux/ | français | cours | CC BY-SA
+ressource: Wikipédia, BIOS (informatique) | https://fr.wikipedia.org/wiki/BIOS_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, UEFI | https://fr.wikipedia.org/wiki/UEFI | français | article | CC BY-SA
+ressource: Wikipédia, Chargeur d'amorçage | https://fr.wikipedia.org/wiki/Chargeur_d'amor%C3%A7age | français | article | CC BY-SA
+ressource: Wikipédia, Système d'exploitation | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'exploitation | français | article | CC BY-SA

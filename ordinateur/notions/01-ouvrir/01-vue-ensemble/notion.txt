@@ -1,0 +1,11 @@
+titre: Les pièces, d'un coup d'œil
+genre: liens
+
+ressource: Wikilivres, L'architecture de base d'un ordinateur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'architecture_de_base_d'un_ordinateur | français | cours | CC BY-SA
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Introduction | français | cours | CC BY-SA
+ressource: Wikilivres, Fonctionnement | https://fr.wikibooks.org/wiki/Monter_un_PC/Fonctionnement | français | cours | CC BY-SA
+ressource: Security in a Box, Des outils pour ta machine | https://securityinabox.org/fr/phones-and-computers/tools | français | cours | CC BY-SA
+ressource: Wikilivres, Assemblage | https://fr.wikibooks.org/wiki/Monter_un_PC/Assemblage | français | exercice | CC BY-SA
+ressource: Wikipédia, Ordinateur | https://fr.wikipedia.org/wiki/Ordinateur | français | article | CC BY-SA
+ressource: Wikipédia, Matériel informatique | https://fr.wikipedia.org/wiki/Mat%C3%A9riel_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Architecture de von Neumann | https://fr.wikipedia.org/wiki/Architecture_de_von_Neumann | français | article | CC BY-SA

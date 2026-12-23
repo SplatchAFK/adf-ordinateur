@@ -1,0 +1,11 @@
+titre: Pourquoi ça te regarde
+genre: liens
+
+ressource: Privacy Guides, Pourquoi la vie privée est importante | https://www.privacyguides.org/fr/basics/why-privacy-matters/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Idées reçues | https://www.privacyguides.org/fr/basics/common-misconceptions/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Sept étapes vers la sécurité numérique | https://ssd.eff.org/fr/module/sept-%C3%A9tapes-vers-la-s%C3%A9curit%C3%A9-num%C3%A9rique | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Online Privacy for Parents and Youth | https://ssd.eff.org/fr/module/online-privacy-for-parents-and-youth | anglais | cours | CC BY
+ressource: Wikipédia, Vie privée | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Vie privée et informatique | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e_et_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Rien à cacher (argument) | https://fr.wikipedia.org/wiki/Rien_%C3%A0_cacher_(argument) | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA

@@ -1,0 +1,9 @@
+id: clavier
+genre: cursus
+nom: Taper au clavier
+description: Dix doigts, et les yeux sur l'écran.
+version: 0.1.0
+base: 0.1.0
+groupe: poser | Bien se poser
+groupe: connaitre | Connaître son clavier
+groupe: gagner | Gagner du temps

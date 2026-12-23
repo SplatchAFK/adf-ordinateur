@@ -1,0 +1,10 @@
+titre: Faire son plan
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Choisir vos outils | https://ssd.eff.org/fr/module/choisir-vos-outils | français | cours | CC BY
+ressource: Privacy Guides, Modélisation des menaces | https://www.privacyguides.org/fr/basics/threat-modeling/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Menaces courantes | https://www.privacyguides.org/fr/basics/common-threats/ | français | cours | CC BY-SA
+ressource: Security in a Box, Créer et protéger plusieurs identités en ligne | https://securityinabox.org/fr/assess-plan/multiple-identities | français | cours | CC BY-SA
+ressource: Wikipédia, Modèle de menace | https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_menace | français | article | CC BY-SA
+ressource: Personal Security Checklist | https://github.com/Lissy93/personal-security-checklist | anglais | outil | MIT

@@ -1,0 +1,11 @@
+titre: Protéger et sauvegarder ses fichiers
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Protéger vos données | https://ssd.eff.org/fr/module/assurer-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es | français | cours | CC BY
+ressource: Security in a Box, Protégez vos informations sensibles | https://securityinabox.org/fr/files/secure-file-storage | français | cours | CC BY-SA
+ressource: Security in a Box, Sauvegarder et se remettre de la perte d’informations | https://securityinabox.org/fr/files/backup | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique: chiffrer votre ordinateur Windows, Mac ou Linux | https://ssd.eff.org/fr/module/guide-pratique-chiffrer-votre-appareil-windows | français | cours | CC BY
+ressource: Wikipédia, Sauvegarde (informatique) | https://fr.wikipedia.org/wiki/Sauvegarde_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Chiffrement de disque | https://fr.wikipedia.org/wiki/Chiffrement_de_disque | français | article | CC BY-SA
+ressource: Privacy Guides, Logiciels de chiffrement | https://www.privacyguides.org/fr/encryption/ | français | outil | CC BY-SA
+ressource: Privacy Guides, Stockage cloud | https://www.privacyguides.org/fr/cloud/ | français | outil | CC BY-SA

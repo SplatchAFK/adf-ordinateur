@@ -1,0 +1,11 @@
+titre: La carte mère
+genre: liens
+
+ressource: Wikilivres, Quelques exemples de bus et de liaisons point à point | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Quelques_exemples_de_bus_et_de_liaisons_point_%C3%A0_point | français | cours | CC BY-SA
+ressource: Wikilivres, La carte mère, chipset et BIOS | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_carte_m%C3%A8re,_chipset_et_BIOS | français | cours | CC BY-SA
+ressource: Wikilivres, Les bus et liaisons point à point (généralités) | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_bus_et_liaisons_point_%C3%A0_point_(g%C3%A9n%C3%A9ralit%C3%A9s) | français | cours | CC BY-SA
+ressource: Wikilivres, Assemblage | https://fr.wikibooks.org/wiki/Monter_un_PC/Assemblage | français | exercice | CC BY-SA
+ressource: Wikipédia, Carte mère | https://fr.wikipedia.org/wiki/Carte_m%C3%A8re | français | article | CC BY-SA
+ressource: Wikipédia, Chipset | https://fr.wikipedia.org/wiki/Chipset | français | article | CC BY-SA
+ressource: Wikipédia, PCI Express | https://fr.wikipedia.org/wiki/PCI_Express | français | article | CC BY-SA
+ressource: Wikipédia, UEFI | https://fr.wikipedia.org/wiki/UEFI | français | article | CC BY-SA

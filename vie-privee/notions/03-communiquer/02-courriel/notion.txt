@@ -1,0 +1,10 @@
+titre: Un courriel plus discret
+genre: liens
+
+ressource: Security in a Box, Sécurisez vos communications par courriel | https://securityinabox.org/fr/communication/secure-email | français | cours | CC BY-SA
+ressource: Privacy Guides, Sécurité des e-mails | https://www.privacyguides.org/fr/basics/email-security/ | français | cours | CC BY-SA
+ressource: Linux Goffinet, Pretty Good Privacy (PGP) | https://linux.goffinet.org/administration/confidentialite/pretty-good-privacy-pgp | français | cours | CC BY-SA
+ressource: Wikipédia, Pretty Good Privacy | https://fr.wikipedia.org/wiki/Pretty_Good_Privacy | français | article | CC BY-SA
+ressource: Wikipédia, Courrier électronique | https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique | français | article | CC BY-SA
+ressource: Privacy Guides, Services d'e-mail | https://www.privacyguides.org/fr/email/ | français | outil | CC BY-SA
+ressource: Privacy Guides, Alias de courrier électronique | https://www.privacyguides.org/fr/email-aliasing/ | français | outil | CC BY-SA

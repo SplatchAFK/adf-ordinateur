@@ -1,0 +1,11 @@
+titre: VPN et Tor, à quoi ça sert vraiment
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Choisir le VPN qui vous convient le plus | https://ssd.eff.org/fr/module/choisir-le-rpv-qui-vous-convient | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : Utiliser Tor | https://ssd.eff.org/fr/module/guide-pratique-utiliser-tor | français | cours | CC BY
+ressource: Privacy Guides, Introduction aux VPNs | https://www.privacyguides.org/fr/basics/vpn-overview/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Introduction à Tor | https://www.privacyguides.org/fr/advanced/tor-overview/ | français | cours | CC BY-SA
+ressource: Security in a Box, Anonymiser vos connexions et communications | https://securityinabox.org/fr/internet-connection/anonymity | français | cours | CC BY-SA
+ressource: Wikipédia, Réseau privé virtuel | https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel | français | article | CC BY-SA
+ressource: Wikipédia, Tor (réseau) | https://fr.wikipedia.org/wiki/Tor_(r%C3%A9seau) | français | article | CC BY-SA
+ressource: Projet Tor, About Tor | https://support.torproject.org/about-tor/ | anglais | référence | CC BY

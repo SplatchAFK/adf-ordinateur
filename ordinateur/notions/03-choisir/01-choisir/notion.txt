@@ -1,0 +1,11 @@
+titre: Choisir sans se faire avoir
+genre: liens
+
+ressource: Wikilivres, Choix | https://fr.wikibooks.org/wiki/Monter_un_PC/Choix | français | cours | CC BY-SA
+ressource: Wikilivres, Avant-propos | https://fr.wikibooks.org/wiki/Monter_un_PC/Avant-propos | français | cours | CC BY-SA
+ressource: Privacy Guides, Choisissez Votre Matériel (Hardware) | https://www.privacyguides.org/fr/basics/hardware/ | français | cours | CC BY-SA
+ressource: Wikipédia, Test de performance | https://fr.wikipedia.org/wiki/Test_de_performance | français | article | CC BY-SA
+ressource: Wikipédia, Ordinateur portable | https://fr.wikipedia.org/wiki/Ordinateur_portable | français | article | CC BY-SA
+ressource: Wikipédia, Obsolescence programmée | https://fr.wikipedia.org/wiki/Obsolescence_programm%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Produit reconditionné | https://fr.wikipedia.org/wiki/Produit_reconditionn%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Indice de réparabilité | https://fr.wikipedia.org/wiki/Indice_de_r%C3%A9parabilit%C3%A9 | français | article | CC BY-SA

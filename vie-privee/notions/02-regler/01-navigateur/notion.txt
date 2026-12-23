@@ -1,0 +1,11 @@
+titre: Régler son navigateur
+genre: liens
+
+ressource: Security in a Box, Naviguez sur le Web de manière plus sécurisée | https://securityinabox.org/fr/internet-connection/safer-browsing | français | cours | CC BY-SA
+ressource: Wikipédia, Navigation privée | https://fr.wikipedia.org/wiki/Navigation_priv%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, UBlock Origin | https://fr.wikipedia.org/wiki/UBlock_Origin | français | article | CC BY-SA
+ressource: Wikipédia, Logiciel antipub | https://fr.wikipedia.org/wiki/Logiciel_antipub | français | article | CC BY-SA
+ressource: Wikipédia, DuckDuckGo | https://fr.wikipedia.org/wiki/DuckDuckGo | français | article | CC BY-SA
+ressource: Privacy Guides, Navigateurs de Bureau | https://www.privacyguides.org/fr/desktop-browsers/ | français | outil | CC BY-SA
+ressource: Privacy Guides, Extensions de navigateur | https://www.privacyguides.org/fr/browser-extensions/ | français | outil | CC BY-SA
+ressource: Privacy Guides, Moteurs de recherche | https://www.privacyguides.org/fr/search-engines/ | français | outil | CC BY-SA

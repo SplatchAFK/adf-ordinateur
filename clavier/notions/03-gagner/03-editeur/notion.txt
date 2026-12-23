@@ -1,0 +1,12 @@
+titre: Modifier un texte sans la souris
+genre: liens
+
+ressource: Linux Goffinet, L’éditeur de texte VI | https://linux.goffinet.org/administration/traitement-du-texte/editeur-de-texte-vi/ | français | cours | CC BY-SA
+ressource: Wikilivres, L'éditeur de texte vi | https://fr.wikibooks.org/wiki/Le_syst%C3%A8me_d'exploitation_GNU-Linux/L'%C3%A9diteur_de_texte_vi | français | cours | CC BY-SA
+ressource: School of SRE, Introduction to Vim | https://linkedin.github.io/school-of-sre/level102/linux_intermediate/introvim/ | anglais | cours | CC BY
+ressource: Linux Upskill Challenge, Day 6 - Editing with “vim” | https://linuxupskillchallenge.org/06/ | anglais | exercice | CC BY
+ressource: Learn X in Y minutes, Vim | https://learnxinyminutes.com/fr/vim/ | français | exemples | CC BY-SA
+ressource: tldr, vim | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/vim.md | français | exemples | CC BY
+ressource: Wikipédia, Vim | https://fr.wikipedia.org/wiki/Vim | français | article | CC BY-SA
+ressource: Wikipédia, Emacs | https://fr.wikipedia.org/wiki/Emacs | français | article | CC BY-SA
+ressource: ArchWiki, Vim | https://wiki.archlinux.org/title/Vim | anglais | référence | GNU FDL

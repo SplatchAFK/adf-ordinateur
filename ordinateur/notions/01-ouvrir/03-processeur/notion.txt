@@ -1,0 +1,11 @@
+titre: Le processeur
+genre: liens
+
+ressource: Wikilivres, Langage machine et assembleur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Langage_machine_et_assembleur | français | cours | CC BY-SA
+ressource: Wikilivres, Les composants d'un processeur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_composants_d'un_processeur | français | cours | CC BY-SA
+ressource: Wikilivres, La performance d'un ordinateur | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/La_performance_d'un_ordinateur | français | cours | CC BY-SA
+ressource: Wikilivres, Architectures multiprocesseurs et multicœurs | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Architectures_multiprocesseurs_et_multic%C5%93urs | français | cours | CC BY-SA
+ressource: Wikipédia, Processeur | https://fr.wikipedia.org/wiki/Processeur | français | article | CC BY-SA
+ressource: Wikipédia, Microprocesseur multi-cœur | https://fr.wikipedia.org/wiki/Microprocesseur_multi-c%C5%93ur | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Moore | https://fr.wikipedia.org/wiki/Loi_de_Moore | français | article | CC BY-SA
+ressource: Wikipédia, Fréquence d'horloge | https://fr.wikipedia.org/wiki/Fr%C3%A9quence_d'horloge | français | article | CC BY-SA

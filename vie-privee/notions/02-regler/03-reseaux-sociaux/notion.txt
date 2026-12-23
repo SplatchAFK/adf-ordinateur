@@ -1,0 +1,11 @@
+titre: Régler ses réseaux sociaux
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Groupes Facebook : réduire les risques | https://ssd.eff.org/fr/module/les-groupes-facebook-r%C3%A9duire-les-risques | français | cours | CC BY
+ressource: Autodéfense contre la surveillance, EFF, Se protéger sur les réseaux sociaux | https://ssd.eff.org/fr/module/comment-vous-prot%C3%A9ger-sur-les-r%C3%A9seaux-sociaux | français | cours | CC BY
+ressource: Security in a Box, Se protéger et protéger ses données en utilisant les réseaux sociaux | https://securityinabox.org/fr/communication/social-media | français | cours | CC BY-SA
+ressource: Cybermalveillance.gouv.fr, La sécurité sur les réseaux sociaux | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/reseaux-sociaux | français | cours | Licence Ouverte
+ressource: Privacy Guides, Suppression de compte | https://www.privacyguides.org/fr/basics/account-deletion/ | français | cours | CC BY-SA
+ressource: Wikipédia, Réseau social (Internet) | https://fr.wikipedia.org/wiki/R%C3%A9seau_social_(Internet) | français | article | CC BY-SA
+ressource: Wikipédia, Fediverse | https://fr.wikipedia.org/wiki/Fediverse | français | article | CC BY-SA
+ressource: Privacy Guides, Réseaux sociaux | https://www.privacyguides.org/fr/social-networks/ | français | outil | CC BY-SA

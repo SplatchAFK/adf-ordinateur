@@ -1,0 +1,13 @@
+titre: Les raccourcis qui servent tous les jours
+genre: liens
+
+ressource: Aide de GNOME, Les raccourcis clavier utiles | https://help.gnome.org/gnome-help/shell-keyboard-shortcuts.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Navigation au clavier | https://help.gnome.org/gnome-help/keyboard-nav.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Définition de raccourcis clavier | https://help.gnome.org/gnome-help/keyboard-shortcuts-set.html.fr | français | cours | CC BY-SA
+ressource: MDN, accesskey HTML global attribute | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/accesskey | anglais | cours | CC BY-SA
+ressource: Wikipédia, Liste des raccourcis clavier | https://fr.wikipedia.org/wiki/Liste_des_raccourcis_clavier | français | article | CC BY-SA
+ressource: Wikipédia, Contrôle (touche) | https://fr.wikipedia.org/wiki/Contr%C3%B4le_(touche) | français | article | CC BY-SA
+ressource: Wikipédia, Raccourci clavier | https://fr.wikipedia.org/wiki/Raccourci_clavier | français | article | CC BY-SA
+ressource: Wikipédia, Copier-coller | https://fr.wikipedia.org/wiki/Copier-coller | français | article | CC BY-SA
+ressource: Wikipedia, Table of keyboard shortcuts | https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts | anglais | article | CC BY-SA
+ressource: Wikipedia, Control key | https://en.wikipedia.org/wiki/Control_key | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Disques durs et SSD
+genre: liens
+
+ressource: Aide de GNOME, Vérification de l’espace disque libre | https://help.gnome.org/gnome-help/disk-capacity.html.fr | français | cours | CC BY-SA
+ressource: Aide de GNOME, Vérification d’éventuels problèmes de disque dur | https://help.gnome.org/gnome-help/disk-check.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, Les mémoires de masse : généralités | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_m%C3%A9moires_de_masse_:_g%C3%A9n%C3%A9ralit%C3%A9s | français | cours | CC BY-SA
+ressource: Wikilivres, Les disques durs | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_disques_durs | français | cours | CC BY-SA
+ressource: Wikilivres, Les solid-state drives | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_solid-state_drives | français | cours | CC BY-SA
+ressource: Wikipédia, Disque dur | https://fr.wikipedia.org/wiki/Disque_dur | français | article | CC BY-SA
+ressource: Wikipédia, SSD | https://fr.wikipedia.org/wiki/SSD | français | article | CC BY-SA
+ressource: Wikipédia, Mémoire flash | https://fr.wikipedia.org/wiki/M%C3%A9moire_flash | français | article | CC BY-SA
+ressource: Wikipédia, Système de fichiers | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_fichiers | français | article | CC BY-SA

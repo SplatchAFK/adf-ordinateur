@@ -1,0 +1,11 @@
+titre: Poser ses dix doigts
+genre: liens
+
+ressource: Wikilivres, Première leçon | https://fr.wikibooks.org/wiki/Dactylographie/Premi%C3%A8re_le%C3%A7on | français | cours | CC BY-SA
+ressource: Wikilivres, Dactylographie | https://fr.wikibooks.org/wiki/Dactylographie | français | cours | CC BY-SA
+ressource: Klavaro, tuteur de dactylographie | https://klavaro.sourceforge.io/fr/index.html | français | exercice | GPL
+ressource: KTouch, entraînement au clavier | https://apps.kde.org/fr/ktouch/ | français | exercice | GPL
+ressource: Tipp10, apprendre à taper à dix doigts | https://www.tipp10.com/fr/ | anglais | exercice | GPL
+ressource: Wikipédia, Dactylographie | https://fr.wikipedia.org/wiki/Dactylographie | français | article | CC BY-SA
+ressource: Wiki du bépo, Apprentissage | https://bepo.fr/wiki/Apprentissage | français | article | GNU FDL
+ressource: Wikipedia, Touch typing | https://en.wikipedia.org/wiki/Touch_typing | anglais | article | CC BY-SA

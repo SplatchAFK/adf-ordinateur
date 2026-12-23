@@ -1,0 +1,11 @@
+titre: Écrans, prises et périphériques
+genre: liens
+
+ressource: Aide de GNOME, Matériel et pilotes | https://help.gnome.org/gnome-help/hardware.html.fr | français | cours | CC BY-SA
+ressource: Wikilivres, Les périphériques et les cartes d'extension | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_p%C3%A9riph%C3%A9riques_et_les_cartes_d'extension | français | cours | CC BY-SA
+ressource: Wikipédia, Périphérique informatique | https://fr.wikipedia.org/wiki/P%C3%A9riph%C3%A9rique_informatique | français | article | CC BY-SA
+ressource: Wikipédia, USB | https://fr.wikipedia.org/wiki/USB | français | article | CC BY-SA
+ressource: Wikipédia, USB Type-C | https://fr.wikipedia.org/wiki/USB_Type-C | français | article | CC BY-SA
+ressource: Wikipédia, High-Definition Multimedia Interface | https://fr.wikipedia.org/wiki/High-Definition_Multimedia_Interface | français | article | CC BY-SA
+ressource: Wikipédia, DisplayPort | https://fr.wikipedia.org/wiki/DisplayPort | français | article | CC BY-SA
+ressource: Wikipédia, Bluetooth | https://fr.wikipedia.org/wiki/Bluetooth | français | article | CC BY-SA

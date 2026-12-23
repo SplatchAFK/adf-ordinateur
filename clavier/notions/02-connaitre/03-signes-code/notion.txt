@@ -1,0 +1,11 @@
+titre: Les signes du code
+genre: liens
+
+ressource: Wikilivres, Les ASCII de 0 à 127 | https://fr.wikibooks.org/wiki/Les_ASCII_de_0_%C3%A0_127 | français | cours | CC BY-SA
+ressource: Wikipédia, Barre oblique inversée | https://fr.wikipedia.org/wiki/Barre_oblique_invers%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Accolade (signe) | https://fr.wikipedia.org/wiki/Accolade_(signe) | français | article | CC BY-SA
+ressource: Wikipédia, Crochet (typographie) | https://fr.wikipedia.org/wiki/Crochet_(typographie) | français | article | CC BY-SA
+ressource: Wikipédia, Barre verticale | https://fr.wikipedia.org/wiki/Barre_verticale | français | article | CC BY-SA
+ressource: Wikipédia, Tilde | https://fr.wikipedia.org/wiki/Tilde | français | article | CC BY-SA
+ressource: Wikipédia, Esperluette | https://fr.wikipedia.org/wiki/Esperluette | français | article | CC BY-SA
+ressource: Wikipédia, American Standard Code for Information Interchange | https://fr.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange | français | article | CC BY-SA

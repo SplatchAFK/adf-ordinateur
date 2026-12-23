@@ -1,0 +1,10 @@
+titre: Effacer pour de vrai
+genre: liens
+
+ressource: Security in a Box, Détruire des informations sensibles | https://securityinabox.org/fr/files/destroy-sensitive-information | français | cours | CC BY-SA
+ressource: Security in a Box, Détruire les données d'identification | https://securityinabox.org/fr/files/destroy-identifying-information | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Guide pratique : supprimer les données de votre ordinateur en toute sécurité | https://ssd.eff.org/fr/module/guide-pratique-supprimer-vos-donn%C3%A9es-en-toute-s%C3%A9curit%C3%A9-sous-windows | français | cours | CC BY
+ressource: Privacy Guides, Suppression de compte | https://www.privacyguides.org/fr/basics/account-deletion/ | français | cours | CC BY-SA
+ressource: Wikipédia, Droit à l'oubli | https://fr.wikipedia.org/wiki/Droit_%C3%A0_l'oubli | français | article | CC BY-SA
+ressource: Wikipédia, Effacement de données | https://fr.wikipedia.org/wiki/Effacement_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Privacy Guides, Caviardage de données et de métadonnées | https://www.privacyguides.org/fr/data-redaction/ | français | outil | CC BY-SA
