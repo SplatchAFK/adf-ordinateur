@@ -9,3 +9,9 @@ Une famille de modules de l'Atlas des fous : la machine, le clavier et la vie pr
 | `vie-privee` | Protéger sa vie privée |
 
 Les sources et les licences sont écrites dans le `README.md` et le `PROVENANCE.md` de chaque module.
+
+## Licence
+
+Copyright (C) 2026 Splatch. Ce dépôt est sous licence GNU GPL, version 3 : voir `LICENSE`.
+
+Les pages vers lesquelles mènent les liens ne sont pas à nous. Chacune garde sa licence.
