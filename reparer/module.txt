@@ -2,7 +2,7 @@ id: reparer
 genre: cursus
 nom: Réparer au lieu de jeter
 description: Un diagnostic simple, puis le bon geste.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: voir | Trouver
 groupe: reparer | Réparer

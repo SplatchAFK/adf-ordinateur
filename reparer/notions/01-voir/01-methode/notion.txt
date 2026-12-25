@@ -3,7 +3,7 @@ genre: liens
 
 ressource: Aide de GNOME, Matériel et pilotes | https://help.gnome.org/gnome-help/hardware.html.fr | français | cours | CC BY-SA
 ressource: Aide de GNOME, Vérification d’éventuels problèmes de disque dur | https://help.gnome.org/gnome-help/disk-check.html.fr | français | cours | CC BY-SA
-ressource: Wikipédia, Dépanneuse | https://fr.wikipedia.org/wiki/D%C3%A9panneuse | français | article | CC BY-SA
+ressource: Wikipédia, Arbre de défaillances | https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9faillances | français | article | CC BY-SA
 ressource: Wikipédia, Repair café | https://fr.wikipedia.org/wiki/Repair_caf%C3%A9 | français | article | CC BY-SA
 ressource: Wikipedia, Troubleshooting | https://en.wikipedia.org/wiki/Troubleshooting | anglais | article | CC BY-SA
 ressource: Wikipedia, Root-cause analysis | https://en.wikipedia.org/wiki/Root-cause_analysis | anglais | article | CC BY-SA
