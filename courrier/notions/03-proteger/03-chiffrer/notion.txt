@@ -1,0 +1,10 @@
+titre: Écrire sans être lu
+genre: liens
+
+ressource: Privacy Guides, Services d'e-mail | https://www.privacyguides.org/fr/email/ | français | cours | CC BY-SA
+ressource: Privacy Guides, Sécurité des e-mails | https://www.privacyguides.org/fr/basics/email-security/ | français | cours | CC BY-SA
+ressource: tldr, gpg | https://github.com/tldr-pages/tldr/blob/main/pages/common/gpg.md | anglais | exemples | CC BY
+ressource: Wikipédia, Pretty Good Privacy | https://fr.wikipedia.org/wiki/Pretty_Good_Privacy | français | article | CC BY-SA
+ressource: Wikipédia, GNU Privacy Guard | https://fr.wikipedia.org/wiki/GNU_Privacy_Guard | français | article | CC BY-SA
+ressource: Wikipedia, Pretty Good Privacy | https://en.wikipedia.org/wiki/Pretty_Good_Privacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Email encryption | https://en.wikipedia.org/wiki/Email_encryption | anglais | article | CC BY-SA

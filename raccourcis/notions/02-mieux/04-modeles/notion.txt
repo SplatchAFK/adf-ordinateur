@@ -1,0 +1,9 @@
+titre: Des bouts de texte tout prêts
+genre: liens
+
+ressource: Documentation de VS Code, Snippets in Visual Studio Code | https://code.visualstudio.com/docs/editing/userdefinedsnippets | anglais | cours | CC BY
+ressource: Wikipédia, Auto-complétion | https://fr.wikipedia.org/wiki/Auto-compl%C3%A9tion | français | article | CC BY-SA
+ressource: Wikipedia, Snippet (programming) | https://en.wikipedia.org/wiki/Snippet_(programming) | anglais | article | CC BY-SA
+ressource: Wikipedia, Autocomplete | https://en.wikipedia.org/wiki/Autocomplete | anglais | article | CC BY-SA
+ressource: Wikipedia, Input method | https://en.wikipedia.org/wiki/Input_method | anglais | article | CC BY-SA
+ressource: Wikipedia, Compose key | https://en.wikipedia.org/wiki/Compose_key | anglais | article | CC BY-SA

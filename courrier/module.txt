@@ -2,7 +2,7 @@ id: courrier
 genre: cursus
 nom: Le courrier électronique
 description: Une boîte claire, et des messages bien écrits.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: ecrire | Écrire
 groupe: trier | Trier

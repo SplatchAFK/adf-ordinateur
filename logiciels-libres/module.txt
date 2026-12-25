@@ -2,7 +2,7 @@ id: logiciels-libres
 genre: cursus
 nom: Les logiciels libres
 description: Utiliser, comprendre, modifier et partager.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: idee | L'idée
 groupe: utiliser | Utiliser

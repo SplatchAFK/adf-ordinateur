@@ -1,0 +1,11 @@
+titre: Dans le navigateur
+genre: liens
+
+ressource: MDN, Accessibilité au clavier | https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Understanding_WCAG/Keyboard | français | cours | CC BY-SA
+ressource: Wikipédia, Onglet (informatique) | https://fr.wikipedia.org/wiki/Onglet_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Barre d'adresse | https://fr.wikipedia.org/wiki/Barre_d'adresse | français | article | CC BY-SA
+ressource: Wikipedia, Tab (interface) | https://en.wikipedia.org/wiki/Tab_(interface) | anglais | article | CC BY-SA
+ressource: Wikipedia, Table of keyboard shortcuts | https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts | anglais | article | CC BY-SA
+ressource: Wikipedia, Address bar | https://en.wikipedia.org/wiki/Address_bar | anglais | article | CC BY-SA
+ressource: Wikipedia, Web browser | https://en.wikipedia.org/wiki/Web_browser | anglais | article | CC BY-SA
+ressource: Wikipedia, Spatial navigation | https://en.wikipedia.org/wiki/Spatial_navigation | anglais | article | CC BY-SA

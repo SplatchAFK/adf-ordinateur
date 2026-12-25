@@ -8,6 +8,7 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 |---|---|
 | Aide de GNOME | CC BY-SA |
 | Documentation de VS Code | CC BY |
+| MDN | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |
 | web.dev | CC BY |

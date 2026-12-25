@@ -12,5 +12,7 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Google | CC BY |
 | Privacy Guides | CC BY-SA |
 | Security in a Box | CC BY-SA |
+| Wikilivres | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |
+| tldr | CC BY |

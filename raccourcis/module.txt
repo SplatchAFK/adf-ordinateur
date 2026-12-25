@@ -2,7 +2,7 @@ id: raccourcis
 genre: cursus
 nom: Les raccourcis utiles
 description: Vingt combinaisons qui changent une journée.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0
 groupe: partout | Partout
 groupe: mieux | Aller plus vite

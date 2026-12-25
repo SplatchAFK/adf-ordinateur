@@ -12,6 +12,7 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Emancip'Asso | CC BY |
 | Guides open source | CC BY |
 | Linux Goffinet | CC BY-SA |
+| Manuel de Pandoc | GPL |
 | Security in a Box | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |

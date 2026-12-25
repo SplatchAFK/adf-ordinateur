@@ -1,0 +1,11 @@
+titre: Se déplacer dans un texte
+genre: liens
+
+ressource: Aide de GNOME, Les raccourcis clavier utiles | https://help.gnome.org/gnome-help/shell-keyboard-shortcuts.html.fr | français | cours | CC BY-SA
+ressource: Documentation de VS Code, Basic editing | https://code.visualstudio.com/docs/editing/codebasics | anglais | cours | CC BY
+ressource: Wikipedia, Table of keyboard shortcuts | https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts | anglais | article | CC BY-SA
+ressource: Wikipedia, Caret navigation | https://en.wikipedia.org/wiki/Caret_navigation | anglais | article | CC BY-SA
+ressource: Wikipedia, Home key | https://en.wikipedia.org/wiki/Home_key | anglais | article | CC BY-SA
+ressource: Wikipedia, Arrow keys | https://en.wikipedia.org/wiki/Arrow_keys | anglais | article | CC BY-SA
+ressource: Wikipedia, Selection (user interface) | https://en.wikipedia.org/wiki/Selection_(user_interface) | anglais | article | CC BY-SA
+ressource: Wikipedia, Cursor (user interface) | https://en.wikipedia.org/wiki/Cursor_(user_interface) | anglais | article | CC BY-SA

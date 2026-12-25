@@ -1,0 +1,13 @@
+titre: Retrouver un vieux message
+genre: liens
+
+ressource: Wikilivres, Mozilla Thunderbird | https://fr.wikibooks.org/wiki/Mozilla_Thunderbird | français | cours | CC BY-SA
+ressource: Privacy Guides, Clients e-mails | https://www.privacyguides.org/fr/email-clients/ | français | cours | CC BY-SA
+ressource: Wikipédia, Client de messagerie | https://fr.wikipedia.org/wiki/Client_de_messagerie | français | article | CC BY-SA
+ressource: Wikipédia, Internet Message Access Protocol | https://fr.wikipedia.org/wiki/Internet_Message_Access_Protocol | français | article | CC BY-SA
+ressource: Wikipédia, Mozilla Thunderbird | https://fr.wikipedia.org/wiki/Mozilla_Thunderbird | français | article | CC BY-SA
+ressource: Wikipedia, Email client | https://en.wikipedia.org/wiki/Email_client | anglais | article | CC BY-SA
+ressource: Wikipedia, Internet Message Access Protocol | https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol | anglais | article | CC BY-SA
+ressource: Wikipedia, Mozilla Thunderbird | https://en.wikipedia.org/wiki/Mozilla_Thunderbird | anglais | article | CC BY-SA
+ressource: Wikipedia, Full-text search | https://en.wikipedia.org/wiki/Full-text_search | anglais | article | CC BY-SA
+ressource: Wikipedia, Email filtering | https://en.wikipedia.org/wiki/Email_filtering | anglais | article | CC BY-SA

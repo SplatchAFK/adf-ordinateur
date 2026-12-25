@@ -1,0 +1,10 @@
+titre: Vivre à plusieurs dans un projet
+genre: liens
+
+ressource: Guides open source, Construire des communautés accueillantes | https://opensource.guide/fr/building-community/ | français | cours | CC BY
+ressource: Guides open source, Votre code de conduite | https://opensource.guide/fr/code-of-conduct/ | français | cours | CC BY
+ressource: Guides open source, Leadership et gouvernance | https://opensource.guide/fr/leadership-and-governance/ | français | cours | CC BY
+ressource: Wikipédia, Fork (développement logiciel) | https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel) | français | article | CC BY-SA
+ressource: Wikipedia, Open-source governance | https://en.wikipedia.org/wiki/Open-source_governance | anglais | article | CC BY-SA
+ressource: Wikipedia, Benevolent dictator for life | https://en.wikipedia.org/wiki/Benevolent_dictator_for_life | anglais | article | CC BY-SA
+ressource: Wikipedia, Fork (software development) | https://en.wikipedia.org/wiki/Fork_(software_development) | anglais | article | CC BY-SA
