@@ -2,7 +2,7 @@ titre: Tout garder chez soi
 genre: liens
 
 ressource: Privacy Guides, Pourquoi la vie privée est importante | https://www.privacyguides.org/fr/basics/why-privacy-matters/ | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Virtualisation | https://debian-handbook.info/browse/fr-FR/stable/sect.virtualization.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Home Assistant | https://fr.wikipedia.org/wiki/Home_Assistant | français | article | CC BY-SA
 ressource: Wikipédia, Auto-hébergement (Internet) | https://fr.wikipedia.org/wiki/Auto-h%C3%A9bergement_(Internet) | français | article | CC BY-SA
 ressource: Wikipedia, Home Assistant | https://en.wikipedia.org/wiki/Home_Assistant | anglais | article | CC BY-SA

@@ -2,7 +2,7 @@ titre: Quel bureau
 genre: liens
 
 ressource: Linux Goffinet, Environnements de bureau Linux | https://linux.goffinet.org/administration/introduction-a-linux/environnements-de-bureau/ | français | cours | CC BY-SA
-ressource: Cahier de l'administrateur Debian, Bureaux graphiques | https://debian-handbook.info/browse/fr-FR/stable/sect.graphical-desktops.html | français | cours | CC BY-SA
+ressource: Cahier de l'administrateur Debian, Bureaux graphiques | https://debian-handbook.info/browse/fr-FR/stable/sect.graphical-desktops.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, GNOME | https://fr.wikipedia.org/wiki/GNOME | français | article | CC BY-SA
 ressource: Wikipédia, KDE | https://fr.wikipedia.org/wiki/KDE | français | article | CC BY-SA
 ressource: Wikipédia, Xfce | https://fr.wikipedia.org/wiki/Xfce | français | article | CC BY-SA

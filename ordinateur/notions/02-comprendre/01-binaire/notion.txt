@@ -4,7 +4,7 @@ genre: liens
 ressource: Wikilivres, L'encodage des données | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'encodage_des_donn%C3%A9es | français | cours | CC BY-SA
 ressource: Wikilivres, Le codage des nombres | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_codage_des_nombres | français | cours | CC BY-SA
 ressource: Wikilivres, Les ASCII de 0 à 127 | https://fr.wikibooks.org/wiki/Les_ASCII_de_0_%C3%A0_127 | français | cours | CC BY-SA
-ressource: JavaScript Algorithms, Bits | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/math/bits/README.fr-FR.md | anglais | exemples | MIT
+ressource: JavaScript Algorithms, Bits | https://github.com/trekhleb/javascript-algorithms/blob/master/src/algorithms/math/bits/README.fr-FR.md | français | exemples | MIT
 ressource: Rosetta Code, Binary digits | https://rosettacode.org/wiki/Binary_digits | anglais | exemples | GNU FDL
 ressource: Wikipédia, Système binaire | https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire | français | article | CC BY-SA
 ressource: Wikipédia, Bit | https://fr.wikipedia.org/wiki/Bit | français | article | CC BY-SA

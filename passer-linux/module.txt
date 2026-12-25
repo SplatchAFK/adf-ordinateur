@@ -2,7 +2,7 @@ id: passer-linux
 genre: cursus
 nom: Passer à Linux
 description: Essayer sans rien casser, puis décider.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: decider | Décider
 groupe: essayer | Essayer

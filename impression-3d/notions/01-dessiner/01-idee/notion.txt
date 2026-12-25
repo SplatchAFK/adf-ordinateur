@@ -2,10 +2,10 @@ titre: Couche après couche
 genre: liens
 
 ressource: Wikibooks, 3D Printing | https://en.wikibooks.org/wiki/3D_Printing | anglais | cours | CC BY-SA
+ressource: Wiki de RepRap, RepRap/fr | https://reprap.org/wiki/RepRap/fr | français | article | GNU FDL
 ressource: Wikipédia, Impression 3D | https://fr.wikipedia.org/wiki/Impression_3D | français | article | CC BY-SA
 ressource: Wikipédia, Dépôt de fil fondu | https://fr.wikipedia.org/wiki/D%C3%A9p%C3%B4t_de_fil_fondu | français | article | CC BY-SA
 ressource: Wikipédia, RepRap | https://fr.wikipedia.org/wiki/RepRap | français | article | CC BY-SA
-ressource: Wiki de RepRap, RepRap/fr | https://reprap.org/wiki/RepRap/fr | anglais | article | GNU FDL
 ressource: Wikipedia, 3D printing | https://en.wikipedia.org/wiki/3D_printing | anglais | article | CC BY-SA
 ressource: Wikipedia, Fused filament fabrication | https://en.wikipedia.org/wiki/Fused_filament_fabrication | anglais | article | CC BY-SA
 ressource: Wikipedia, RepRap | https://en.wikipedia.org/wiki/RepRap | anglais | article | CC BY-SA
